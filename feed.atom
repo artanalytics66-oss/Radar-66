@@ -2,10 +2,737 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://artanalytics66-oss.github.io/Radar-66/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-14T12:21:22.468Z</updated>
+    <updated>2026-12-15T18:13:35.117Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://artanalytics66-oss.github.io/Radar-66/index.html"/>
     <link rel="self" href="https://artanalytics66-oss.github.io/Radar-66/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[В Anthropic одновременно работают 43 000 ИИ-агентов]]></title>
+        <id>https://habr.com/ru/companies/bothub/articles/1120530/</id>
+        <link href="https://habr.com/ru/companies/bothub/articles/1120530/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120530"/>
+        <updated>2026-12-15T17:49:06.000Z</updated>
+        <summary type="html"><![CDATA[Это в восемь раз больше, чем сотрудников (5300 человек). Эти цифры опубликовали в новом исследовании Evidence from scaling agents at Anthropic.  В нем компания рассказала, как за восемь месяцев изменилась внутренняя работа компании благодаря командам ИИ-агентов.
+Anthropic переходит от использования отдельных ИИ-помощников к большим командам агентов, которые самостоятельно распределяют задачи, обмениваются результатами и координируют работу друг с другом. 
+ Читать далее]]></summary>
+        <author>
+            <name>DashaPasha (BotHub)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Акции NAD обновили 52-недельный минимум — $9,65]]></title>
+        <id>https://ru.investing.com/news/company-news/article-93CH-3505984</id>
+        <link href="https://ru.investing.com/news/company-news/article-93CH-3505984"/>
+        <updated>2026-12-15T17:47:49.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Директор ChoiceOne Financial купил акций на $160 653]]></title>
+        <id>https://ru.investing.com/news/insider-trading-news/article-93CH-3505983</id>
+        <link href="https://ru.investing.com/news/insider-trading-news/article-93CH-3505983"/>
+        <updated>2026-12-15T17:46:53.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Типология происхождения объектов‑значений в методологии DDD и её последствия для практики проектирования]]></title>
+        <id>https://habr.com/ru/articles/1120528/</id>
+        <link href="https://habr.com/ru/articles/1120528/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120528"/>
+        <updated>2026-12-15T17:46:36.000Z</updated>
+        <summary type="html"><![CDATA[В статье - типология объектов-значений DDD  для решения задач создания, определения источника истины, жизненного цикла и передачи между контекстами.
+ Читать далее]]></summary>
+        <author>
+            <name>it12345</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[На Android‑планшете OnePlus Pad 2 Pro запустили macOS 27 без виртуальной машины]]></title>
+        <id>https://habr.com/ru/articles/1120526/</id>
+        <link href="https://habr.com/ru/articles/1120526/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120526"/>
+        <updated>2026-12-15T17:45:29.000Z</updated>
+        <summary type="html"><![CDATA[Разработчик из Китая под никнеймом yzddmr6 портировал macOS 27.3 на планшет OnePlus Pad 2 Pro с чипом Snapdragon 8 Elite. Рядом с macOS можно установить Android и Ubuntu, а выбирать нужную ОС при включении.
+ Читать далее]]></summary>
+        <author>
+            <name>daniilshat</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Origin Bancorp временно приостановила торги акциями сотрудников]]></title>
+        <id>https://ru.investing.com/news/sec-filings/article-93CH-3505982</id>
+        <link href="https://ru.investing.com/news/sec-filings/article-93CH-3505982"/>
+        <updated>2026-12-15T17:44:25.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Акции Zions Bancorporation ADR упали до 52-недельного минимума]]></title>
+        <id>https://ru.investing.com/news/company-news/article-93CH-3505981</id>
+        <link href="https://ru.investing.com/news/company-news/article-93CH-3505981"/>
+        <updated>2026-12-15T17:44:06.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3D-печать твердого ракетного топлива: обзорная статья на текущее положение в мире и наши достижения]]></title>
+        <id>https://habr.com/ru/articles/1120524/</id>
+        <link href="https://habr.com/ru/articles/1120524/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120524"/>
+        <updated>2026-12-15T17:37:29.000Z</updated>
+        <summary type="html"><![CDATA[В этой обзорной статье я перечислю основные направления разработки технологии 3D-печати ракетного топлива, укажу на лидеров технологической гонки, явно намекну на практическое применение напечатанной продукции и расскажу о результатах исследований нашего скромного коллектива, который за это время превратился из проекта "Экспансия" в компанию "Экспансия Rocket Systems" (далее — Экспансия RS). В статье будут эксклюзивные для рунета фото и видеоматериалы, выдающиеся стартапы, ссылки на тематические подкасты и научные статьи, так что не проходите мимо.
+ Читать далее]]></summary>
+        <author>
+            <name>additive_rocket_science</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[План заморозки пакетной базы Debian 14]]></title>
+        <id>https://www.opennet.ru/opennews/art.shtml?num=66927</id>
+        <link href="https://www.opennet.ru/opennews/art.shtml?num=66927"/>
+        <updated>2026-12-15T17:36:33.000Z</updated>
+        <summary type="html"><![CDATA[Разработчики Debian опубликовали план заморозки пакетной базы выпуска  Debian 14 "Forky". Релиз Debian 14 ожидается во второй половине 2027 года, но не в августе как Debian 13, а в июне или июле.]]></summary>
+        <author>
+            <name>OpenNews.opennet.ru: Общая лента новостей</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FatPipe переизбрала совет директоров и утвердила аудитора]]></title>
+        <id>https://ru.investing.com/news/sec-filings/article-93CH-3505980</id>
+        <link href="https://ru.investing.com/news/sec-filings/article-93CH-3505980"/>
+        <updated>2026-12-15T17:32:57.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[American Express раскрыла статистику просрочек по картам за осень 2026]]></title>
+        <id>https://ru.investing.com/news/sec-filings/article-93CH-3505977</id>
+        <link href="https://ru.investing.com/news/sec-filings/article-93CH-3505977"/>
+        <updated>2026-12-15T17:28:33.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Imperial Brands отклонила заявку Altria и Japan Tobacco]]></title>
+        <id>https://ru.investing.com/news/stock-market-news/article-3505978</id>
+        <link href="https://ru.investing.com/news/stock-market-news/article-3505978"/>
+        <updated>2026-12-15T17:27:29.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Акции Piper Sandler обновили 52-недельный минимум — $54,83]]></title>
+        <id>https://ru.investing.com/news/company-news/article-93CH-3505975</id>
+        <link href="https://ru.investing.com/news/company-news/article-93CH-3505975"/>
+        <updated>2026-12-15T17:25:10.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Акции Blackline обновили 52-недельный минимум — $24,28]]></title>
+        <id>https://ru.investing.com/news/company-news/article-93CH-3505974</id>
+        <link href="https://ru.investing.com/news/company-news/article-93CH-3505974"/>
+        <updated>2026-12-15T17:24:37.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Топ ИБП для дома в 2027 году — от роутера до трёхфазного резерва]]></title>
+        <id>https://habr.com/ru/articles/1120522/</id>
+        <link href="https://habr.com/ru/articles/1120522/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120522"/>
+        <updated>2026-12-15T17:18:19.000Z</updated>
+        <summary type="html"><![CDATA[Когда речь касается бесперебойного питания,  источник источнику рознь. Чтобы не потерять открытый файл и выключить компьютер — достаточно портативного ИБП, который купит пользователю пять минут. Котлу за городом порой нужно проработать до утра. А если случаются отключения — хочется, чтобы в доме продолжали работать связь, отопление, холодильник и хотя бы часть освещения.
+ Читать далее]]></summary>
+        <author>
+            <name>EgorKotkin</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Глава Culp купил акций компании на $18 440]]></title>
+        <id>https://ru.investing.com/news/insider-trading-news/article-93CH-3505973</id>
+        <link href="https://ru.investing.com/news/insider-trading-news/article-93CH-3505973"/>
+        <updated>2026-12-15T17:17:18.000Z</updated>
+        <author>
+            <name>Investing.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DUX OS Первая загрузка средствами Grub2]]></title>
+        <id>https://habr.com/ru/articles/1090708/</id>
+        <link href="https://habr.com/ru/articles/1090708/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1090708"/>
+        <updated>2026-12-15T17:13:49.000Z</updated>
+        <summary type="html"><![CDATA[Приветствую!
+В связи с тем что в сети полно материалов по защищенному режиму, например тут в этой статье мы рассмотрим только стандарт Multiboot2 и вещи связанные с DUX OS.
+И так приступим. Первая идея по которой был написан код изначально была основана на коде Grub2 из OpenSuse. Там есть туториал который выводит поля струтктур которые загрузчик передает ядру. Далее я буду ссылаться на этот документ где написан тот же код.
+ Читать далее]]></summary>
+        <author>
+            <name>GNU_Dimarik</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Кто-то ломится в мой SSH — а я узнаю об этом раньше, чем он успеет ввести пароль]]></title>
+        <id>https://habr.com/ru/articles/1120520/</id>
+        <link href="https://habr.com/ru/articles/1120520/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120520"/>
+        <updated>2026-12-15T17:10:07.000Z</updated>
+        <summary type="html"><![CDATA[Подтверждаю входы в SSH и прокси свайпом на телефоне: свой протокол, подписи ECDSA и один клиент на пять платформ на чистом Go
+У меня есть SOCKS5-прокси и несколько серверов. Долго всё было как у всех: пароли, ключи, кое-где TOTP. И каждый раз, когда в логах мелькал незнакомый IP, я ловил себя на мысли: хорошо бы сервер не просто записывал это в лог, а спрашивал меня. «С такого-то адреса, из такого-то города, под такой-то учёткой хотят войти — пускать?» А я бы посмотрел и решил.
+TOTP так не умеет: код из шести цифр ничего не говорит о том, кто и откуда входит, его просто переписывают. SMS — то же самое, только платно и медленно. Бот в Telegram ближе к идее, но это сторонний сервис, токен бота, который тоже надо где-то хранить, и зависимость от того, откроется ли Telegram завтра.
+В итоге я написал своё. Проект называется VoxAuth, код открыт под MIT. Ниже — как он устроен, какие решения пришлось принимать и где у него слабые места.
+ Читать далее]]></summary>
+        <author>
+            <name>Falknat</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[За новогоднее поздравление — курс в подарок и скидки до 75%]]></title>
+        <id>https://habr.com/ru/companies/otus/articles/1119066/</id>
+        <link href="https://habr.com/ru/companies/otus/articles/1119066/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119066"/>
+        <updated>2026-12-15T17:10:04.000Z</updated>
+        <summary type="html"><![CDATA[У каждого в IT есть человек, которому давно хочется сказать спасибо за что-то посерьёзнее, чем очередной апрув в ревью. В OTUS мы решили, что конец года — отличный для этого повод, и запустили новогоднюю гирлянду поздравлений. Под катом рассказываем, как отправить открытку и заодно поучаствовать в розыгрыше бесплатного обучения и скидок до 75%.
+ Праздник начинается здесь]]></summary>
+        <author>
+            <name>MaxRokatansky (OTUS)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[62 000 вызовов спустя: чему нас научил MCP‑сервер для SEO и GEO]]></title>
+        <id>https://habr.com/ru/articles/1120518/</id>
+        <link href="https://habr.com/ru/articles/1120518/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120518"/>
+        <updated>2026-12-15T17:08:45.000Z</updated>
+        <summary type="html"><![CDATA[Коротко. В марте 2026 года мы сделали MCP‑сервер (Model Context Protocol) для нашего GEO‑сервиса, который отслеживает, как бренды появляются в ответах ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews, Алисы и других нейросетей. За девять месяцев через него прошло около 62 000 запросов к API от 252 пользователей, а инструментов стало 137 вместо нескольких. Главные уроки оказались не про ИИ, а про обвязку: OAuth, который не отваливается, таймауты долгих задач, фильтрация того, что уходит наружу, и учёт токенов. За токены платит пользователь.
+Все цифры — из логов нашего прода.
+ Читать далее]]></summary>
+        <author>
+            <name>antonkochenevsky</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Один файл правил на браузер и сервер: JavaScript внутри Rust для пошаговой браузерной RPG]]></title>
+        <id>https://habr.com/ru/articles/1120516/</id>
+        <link href="https://habr.com/ru/articles/1120516/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120516"/>
+        <updated>2026-12-15T17:08:03.000Z</updated>
+        <summary type="html"><![CDATA[Мы делаем браузерную RPG с пошаговым боем в духе игр нулевых. Все правила игры, от цен до каждого удара, живут в одном файле на JavaScript, и этот файл без единой правки работает в двух местах: в браузере игрока и на сервере на Rust, во встроенном QuickJS. Рассказываю, зачем так, как устроена граница между ними, как мы проверяем, что обе стороны считают одинаково, и что в этой схеме неудобно.
+Сразу про то, как мы работаем: код у нас пишет Claude, задачи, решения и проверку делаем мы. Этот текст тоже помогал готовить ИИ, факты и числа сверены с репозиторием.
+ Читать далее]]></summary>
+        <author>
+            <name>warpg</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PenguinForge: 342 сценария, 5 ГБ и один сервер]]></title>
+        <id>https://habr.com/ru/articles/1120514/</id>
+        <link href="https://habr.com/ru/articles/1120514/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120514"/>
+        <updated>2026-12-15T17:02:42.000Z</updated>
+        <summary type="html"><![CDATA[PenguinForge — бесплатный тренажёр по Linux и DevOps в браузере. 342 сценария: настоящие Docker, Kubernetes и systemd в изолированных песочницах, автопроверка, код открыт под AGPL-3.0. В статье — как один человек с ИИ собрал это на одной прерываемой ВМ: две песочницы, генератор сценариев из примитивов, бэкапы в S3 и грабли, на которые я наступил. Попробовать: penguinforge.ru 
+ Читать далее]]></summary>
+        <author>
+            <name>alkaurov</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[8 слабых мест ИИ‑агента в роли руководителя проекта: разбор на реальных примерах]]></title>
+        <id>https://habr.com/ru/companies/shtab/articles/1120390/</id>
+        <link href="https://habr.com/ru/companies/shtab/articles/1120390/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120390"/>
+        <updated>2026-12-15T17:01:03.000Z</updated>
+        <summary type="html"><![CDATA[Во время разработки приложения менеджер поручает AI‑агенту часть работы — создать личный кабинет с онлайн‑оплатой к дате релиза. Через несколько минут в системе появляется план, который включает в себя разработку, подключение платежных сервисов, настройку, тесты оплат. План выглядит логично, поэтому агент запускает поэтапную работу. 
+Но в момент, когда агент начинает интерпретировать техническую информацию, юридические нюансы и другие детали по‑своему, у проджект‑менеджера начинаются сложности. Проблемы растут как снежный ком, потому что одна ошибка на проде приводит к следующей, и онлайн‑оплаты просто не проходят. И это только половина проблемы, потому что во время работы AI‑агент беспощадно сжигает токены, которые потом придется повторно тратить на переделки.
+Рассказываем, где ИИ‑агент может ошибиться, когда ведет проект, и как поймать ошибку, пока она не обошлась слишком дорого.
+ Читать далее]]></summary>
+        <author>
+            <name>shtab_app (Shtab)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Сто номеров и десять SIP-подключений: как Битрикс24 узнаёт, на какой номер звонил клиент]]></title>
+        <id>https://habr.com/ru/articles/1120512/</id>
+        <link href="https://habr.com/ru/articles/1120512/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120512"/>
+        <updated>2026-12-15T17:00:24.000Z</updated>
+        <summary type="html"><![CDATA[У застройщика, с которым мы работаем, больше ста городских номеров. Номера разведены по рекламе: площадки объявлений, отдельные жилые комплексы, сайт. Все номера живут в виртуальной АТС МегаФона. Отдел продаж работает в коробочном Битрикс24, и задача звучала просто: пусть звонки приходят во встроенный телефон Битрикса, а в лиде будет видно, на какой номер звонили.
+Просто не получилось сразу по двум причинам. Первая - лимит на число SIP-подключений. Вторая - то, как разные площадки передают звонок в АТС. Про обе ниже, с кодом модуля и тем, что мы увидели на живых звонках.
+ Читать далее]]></summary>
+        <author>
+            <name>makele</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ИИ-стоматолог часть 3]]></title>
+        <id>https://habr.com/ru/articles/1120510/</id>
+        <link href="https://habr.com/ru/articles/1120510/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120510"/>
+        <updated>2026-12-15T16:49:05.000Z</updated>
+        <summary type="html"><![CDATA[Исследовательский прототип на открытых данных. Это не медицинское изделие, оно не заменяет осмотр стоматолога, прицельный снимок или КЛКТ.
+В второй части я остановился на том, что патологии находятся хорошо, а номера зубов съезжают. Детектор зубов на 640 px терял резцы, пропускал премоляры и не рисовал рамку на разрушенном зубе. Из-за этого не собирался итоговый протокол.
+Здесь я описываю, как это чинил, и отмечаю, что осталось непроверенным. В отчёте теперь четыре класса: кариес, периапикальный очаг, остаточный корень и ретенция. Пломбы, каналы, коронки, мосты и импланты остались внутри пайплайна. Они помогают отсеивать ложные срабатывания, но на снимке я их не рисую.
+ Читать далее]]></summary>
+        <author>
+            <name>X_ray_ml</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Представлен HeimdallOS, форк дистрибутива Talos Linux]]></title>
+        <id>https://www.opennet.ru/opennews/art.shtml?num=66926</id>
+        <link href="https://www.opennet.ru/opennews/art.shtml?num=66926"/>
+        <updated>2026-12-15T16:44:51.000Z</updated>
+        <summary type="html"><![CDATA[Опубликован первый релиз HeimdallOS, свободного форка дистрибутива Talos Linux. Как и Talos, HeimdallOS не содержит командной оболочки и SSH, управляется только через API с взаимной аутентификацией по TLS и обновляется атомарно с возможностью отката изменений. Форк был создан после того, как в сентябре 2026 года компанию Sidero Labs, развивающую Talos, поглотила корпорация Yardi. Код проекта написан на языке Go и распространяется под унаследованной от Talos лицензией MPL-2.0, новые компоненты публикуются под лицензией Apache-2.0. Для загрузки подготовлены установочный ISO-образ (341 МБ), образ диска (216 МБ) и установщик в виде контейнера (amd64).]]></summary>
+        <author>
+            <name>OpenNews.opennet.ru: Общая лента новостей</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[В России открыли движение по обновлённому участку трассы М-12 «Восток» от Екатеринбурга до Тюмени]]></title>
+        <id>3324488</id>
+        <link href="https://vc.ru/transport/3324488-otkrytie-obnovlennogo-uchastka-trassy-m-12-ot-ekaterinburga-do-tyumeni?from=rss"/>
+        <updated>2026-12-15T16:44:04.000Z</updated>
+        <summary type="html"><![CDATA[Время в пути между городами сократится до 3,5 часа.]]></summary>
+        <author>
+            <name>Таня Боброва</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Как я сделал себе Н.Музыку вместо всем известного приложения и стал немного счастливее]]></title>
+        <id>https://habr.com/ru/articles/1120506/</id>
+        <link href="https://habr.com/ru/articles/1120506/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120506"/>
+        <updated>2026-12-15T16:41:54.000Z</updated>
+        <summary type="html"><![CDATA[После нескольких лет на Яндекс Музыке и двух месяцев ожидания черного экрана по 30–40 секунд на iPhone 17 Pro я не выдержал и собрал себе свой собственный iOS‑плеер, с переносом библиотеки из Яндекс музыки, мультиисточниковым поиском, компактным хранением треков и нормальным эквалайзером под наушники и машину. Рассказываю, как все устроено под капотом, какие грабли подкинула CoreAudio и как вайбкодерский по своей сути проект пережил внезапный бан в Claude на полпути.
+ А что же случилось дальше?]]></summary>
+        <author>
+            <name>illaitar</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Как я создал аддон для SOLIDWORKS с помощью ИИ]]></title>
+        <id>https://habr.com/ru/articles/1120504/</id>
+        <link href="https://habr.com/ru/articles/1120504/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120504"/>
+        <updated>2026-12-15T16:39:29.000Z</updated>
+        <summary type="html"><![CDATA[Я работаю инженером‑конструктором более 15 лет, большую часть этого времени — в SOLIDWORKS. За эти годы накопилось немало операций, которые хотелось автоматизировать: заполнение свойств, оформление спецификаций, обозначение видов, выпуск PDF. Я понимал, как должен выглядеть результат, но не умел программировать. Примерно год назад начал осваивать нейросети и постепенно собрал собственный аддон — «Плагин Конструктора», или PlagKS.
+Хочу рассказать, как я прошёл путь от первых макросов до отдельной вкладки в SOLIDWORKS, почему работающая у меня функция отказалась работать у коллеги и как его замечания изменили программу.
+ Читать далее]]></summary>
+        <author>
+            <name>plagks</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Пишу игровой движок с нуля и знаю, что никогда его не закончу]]></title>
+        <id>https://habr.com/ru/articles/1120500/</id>
+        <link href="https://habr.com/ru/articles/1120500/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120500"/>
+        <updated>2026-12-15T16:36:15.000Z</updated>
+        <summary type="html"><![CDATA[Зачем я начал писать ещё один никому не нужный игровой движок, да ещё и объяснять шаг за шагом, как он устроен? Рассказываю, как дошёл до этого от «змейки» на JavaScript и своего процессора в Logisim.
+ Читать далее]]></summary>
+        <author>
+            <name>Dima2801g</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Релизы 1С за 7–13 декабря. Что изменилось в ЗУП, УНФ и Рознице]]></title>
+        <id>https://habr.com/ru/companies/infostart/articles/1120498/</id>
+        <link href="https://habr.com/ru/companies/infostart/articles/1120498/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120498"/>
+        <updated>2026-12-15T16:30:51.000Z</updated>
+        <summary type="html"><![CDATA[В декабре 2026 года для 1С:ЗУП вышли два обновления с разными требованиями к платформе. Чтобы выгружать сведения для военкоматов, достаточно версии 8.3.27.1688 и релиза ЗУП 3.1.38.169. Для нового рабочего места по воинскому учёту нужен релиз 3.1.40.24 и платформа не ниже 8.5.1.1150.
+ Читать далее]]></summary>
+        <author>
+            <name>infostart-press (INFOSTART.RU)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Хватит использовать аблитерированные модели! Есть способ по-лучше…]]></title>
+        <id>https://habr.com/ru/articles/1120496/</id>
+        <link href="https://habr.com/ru/articles/1120496/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120496"/>
+        <updated>2026-12-15T16:28:41.000Z</updated>
+        <summary type="html"><![CDATA[Аблитерированная ЛЛМ отличается от оригинала, обычно, всего парой векторов на каждом слое. Можно сказать, что на 99,99% это одна и та же модель. Вырезать векторы отказов можно в рантайме, в нужный момент и в нужной сессии (например, после отказа модели) вместо того, чтобы править сами веса на диске. Этот подход правильней, так как позволяет сохранить качество оригинала и вызывать аблитерацию по требованию, без перезагрузки весов в память.
+ Читать далее]]></summary>
+        <author>
+            <name>merced2001</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Угадайте надпись по движению руки: ChatGPT думал над этим роликом 10 минут]]></title>
+        <id>https://habr.com/ru/articles/1120488/</id>
+        <link href="https://habr.com/ru/articles/1120488/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120488"/>
+        <updated>2026-12-15T16:20:49.000Z</updated>
+        <summary type="html"><![CDATA[Автор этого 19-секундного ролика Peter W: камера снимает почти вровень со столом, человек пишет ручкой на листе, а лист виден с ребра, так что надписи в кадре нет. Ролик загрузили в ChatGPT с просьбой определить написанное по движениям ручки. Модель работала 10 минут 15 секунд и выдала свою версию, она под спойлером, можно сначала угадать самим. Рядом разбираю, что в этом опыте проверено, а что известно со слов автора публикации и участников опыта, что OpenAI пишет про новую поддержку аудио и видео в GPT-6.3 Astra и как повторить опыт, если есть доступ.
+ Читать далее]]></summary>
+        <author>
+            <name>opium</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nintendo ужесточит правила публикации игр в цифровом магазине eShop для борьбы с низкокачественными проектами]]></title>
+        <id>https://habr.com/ru/articles/1120492/</id>
+        <link href="https://habr.com/ru/articles/1120492/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120492"/>
+        <updated>2026-12-15T16:12:49.000Z</updated>
+        <summary type="html"><![CDATA[Японская Nintendo ужесточает правила публикации игр в цифровом магазине eShop для консолей Switch и Switch 2, чтобы сократить объём низкокачественных проектов, клонов популярных тайтлов и низкокачественного софта, выпускаемого исключительно ради заработка. Об этом в LinkedIn рассказал основатель аналитической платформы GameDiscoverCo Саймон Карлесс.
+ Читать далее]]></summary>
+        <author>
+            <name>Travis_Macrif</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Один питч, две шкалы: как мы свели сайт и Telegram-бота к одному API]]></title>
+        <id>https://habr.com/ru/articles/1120490/</id>
+        <link href="https://habr.com/ru/articles/1120490/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120490"/>
+        <updated>2026-12-15T16:12:03.000Z</updated>
+        <summary type="html"><![CDATA[На хакатоне мы сделали тренажёр для защиты стартапов. На ревью выяснилось, что сайт оценивает питч по шкале до 10, а у Telegram-бота своя формула с разными весами критериев. Пришлось договориться, кто считает баллы и что делать, если студент уже ответил, а модель упала.
+ Читать далее]]></summary>
+        <author>
+            <name>Vlad979</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Каких разрывов может быть несчётно много? Шесть кирпичей одного доказательства и чем Гейне круче Коши]]></title>
+        <id>https://habr.com/ru/articles/1120138/</id>
+        <link href="https://habr.com/ru/articles/1120138/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120138"/>
+        <updated>2026-12-15T16:10:00.000Z</updated>
+        <summary type="html"><![CDATA[Представьте себе функцию, у которой на каждом интервале есть и скачок, и устранимый разрыв. Может ли у неё быть несчётно много разрывов второго рода?
+А может ли быть несчётным множество точек скачка? Или точек устранимого разрыва?
+Начнём с экзамена по логике и кирпича, выпавшего из самолёта. На рисунках разберём, почему большой разрыв не помещается в узкой полосе. Докажем теорему двумя способами и построим функцию, у которой в каждом интервале есть разрывы всех трёх видов.
+ Разобрать доказательства]]></summary>
+        <author>
+            <name>master_program</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Реестр ПО для собственных нужд – что это и кому туда надо?]]></title>
+        <id>https://habr.com/ru/companies/aglegal/articles/1120484/</id>
+        <link href="https://habr.com/ru/companies/aglegal/articles/1120484/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120484"/>
+        <updated>2026-12-15T16:08:03.000Z</updated>
+        <summary type="html"><![CDATA[В России появился новый реестр для компаний  – «Реестр ПО для собственных нужд» – что это? И что это за нужды такие? Я разобрался, рассказываю! 
+ Читать далее]]></summary>
+        <author>
+            <name>Maximillus (AG-LEGAL)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Страшные фичи ChatGPT 6.3 Astra: прослушка, кража паролей, детектор лжи]]></title>
+        <id>https://habr.com/ru/companies/speshu_ai/articles/1120482/</id>
+        <link href="https://habr.com/ru/companies/speshu_ai/articles/1120482/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120482"/>
+        <updated>2026-12-15T16:04:02.000Z</updated>
+        <summary type="html"><![CDATA[Вычислить пароль по отражению в зрачке, расшифровать переписку по стуку клавиш, восстановить рукописи по движениям запястья и поймать на лжи топ-менеджера — соцсети взорвались буквально через три дня после выхода GPT-6.3 Astra. 11 декабря 2026 года OpenAI выпустили новую флагманскую модель, которая превратила веб-камеру и микрофон в шпионский сканер спецслужб.
+Мы разобрали пять самых вирусных демо и сверили их с реальными кейсами по атакам по сторонним каналам (side-channel attacks). Оказалось, что за частью фокусов стоят уязвимости, доказанные исследователями безопасности еще десять лет назад, тогда как другие видео держатся на студийном свете и не работают на обычном ноутбуке. В финале даем практический чек-лист, как защититься от реальных угроз без шапочки из фольги.
+ Читать далее]]></summary>
+        <author>
+            <name>SpeShuAI (SpeShu.AI)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Псевдонормальное зрение]]></title>
+        <id>https://habr.com/ru/articles/1120480/</id>
+        <link href="https://habr.com/ru/articles/1120480/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120480"/>
+        <updated>2026-12-15T16:03:25.000Z</updated>
+        <summary type="html"><![CDATA[Вчера узнал классную штуку, называется псевдонормальное зрение. 
+У нас в глазах есть колбочки трех разных типов, воспринимающие красный, зеленый и синий цвета. И эти колбочки отличаются в основном светочувствительным белком. Бывает такая мутация, при которой "зеленые" колбочки получают белок из "красных" колбочек. Такие люди зеленый и красный цвет видят как красный. Есть обратная мутация, где происходит все то же самое, но наоборот - эти люди оба цвета видят как зеленый. 
+Более интересный случай: иногда бывает двойная мутация, когда белок из "зеленых" колбочек живет в "красных" и наоборот. И при некоторых допущениях о строении глаза и мозга, такие люди могут видеть зеленый как красный, а красный как зеленый. 
+Весь прикол в том, что этот вопрос - прекрасный полигон для философов. Как я понимаю, нет никаких официально принятых доказательств, что такие люди действительно инвертированно воспринимают эти цвета. Они, во-первых, могут и не подозревать о своей особенности. И, во-вторых, это само по себе, является глубоким философским вопросом - а имеет ли вообще смысл говорить, что эти люди по-другому восрпинимают зеленый и красный.
+Термин - псевдонормальное зрение.
+Абстракт этой статьи говорит, что таких людей может быть в среднем 14 из 10000
+https://diversityreadinglist.org/pseudonormal-vision-an-actual-case-of-qualia-inversion/
+ Читать далее]]></summary>
+        <author>
+            <name>khdavid</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[На Reddit появилась проверка возраста и ограничения для несовершеннолетних]]></title>
+        <id>https://habr.com/ru/articles/1120478/</id>
+        <link href="https://habr.com/ru/articles/1120478/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120478"/>
+        <updated>2026-12-15T16:02:34.000Z</updated>
+        <summary type="html"><![CDATA[Reddit объявил о введении системы проверки возраста и ограничений для подростков. Платформа заблокирует несовершеннолетним доступ к ряду функций и усилит контроль за контентом для взрослых. 
+Нововведение начнет действовать в США и странах ЕС. Чтобы определить, принадлежит аккаунт подростку или взрослому, Reddit использует модель прогнозирования возраста. Она анализирует данные аккаунта (например, как давно он был создан) и привязанный к нему адрес электронной почты. При необходимости учитываются и другие аспекты активности: публикации, комментарии и подписки пользователя.
+ Читать далее]]></summary>
+        <author>
+            <name>AnnieBronson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Swift на Android: общий код для двух нативных приложений. Опыт Linqo]]></title>
+        <id>https://habr.com/ru/articles/1120476/</id>
+        <link href="https://habr.com/ru/articles/1120476/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120476"/>
+        <updated>2026-12-15T16:01:32.000Z</updated>
+        <summary type="html"><![CDATA[Зачем переписывать на Kotlin то, что уже работает на Swift? Когда я взялся за Android-версию своего приложения, мне совсем не хотелось поддерживать две версии одной и той же логики и исправлять одни и те же ошибки дважды.
+Привет, Хабр! Я Кантемир, iOS-разработчик и автор Linqo – приложения для изучения разговорного английского. Вся бизнес-логика iOS-версии написана на Swift. А на последнем месте работы я внедрял Kotlin Multiplatform, поэтому имею представление о том, как выглядит общий Kotlin-код на iOS. В Linqo я решил попробовать наоборот – взять бизнес-логику, уже написанную на Swift для iOS, и использовать её на Android.
+В своей первой статье на Хабре покажу на небольшом примере, как вызвать Swift-код из Kotlin через swift-java и использовать одну и ту же логику на iOS и Android.
+ Читать далее]]></summary>
+        <author>
+            <name>vologirov</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Чат-бот на локальных моделях: свой RAG на ноутбуке]]></title>
+        <id>https://habr.com/ru/articles/1119560/</id>
+        <link href="https://habr.com/ru/articles/1119560/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119560"/>
+        <updated>2026-12-15T16:00:59.000Z</updated>
+        <summary type="html"><![CDATA[Чат-боты — интересная тема, когда заходит разговор о личном помощнике в какой-либо нише. Всегда удобно держать под рукой специализированного бота, или даже не одного, у которого есть актуальная информация по нужной теме. Я тоже задался этим вопросом, но на локальных моделях.
+Предупрежу заранее: не ждите прорывных результатов. Это всего лишь мой ноутбук, а не серверное решение.
+ Читать далее]]></summary>
+        <author>
+            <name>voshod773</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Представлен проект Dictator Liberated — это открытая версия ИИ‑агента Dictator от Telegram для Windows и Linux]]></title>
+        <id>https://habr.com/ru/articles/1120474/</id>
+        <link href="https://habr.com/ru/articles/1120474/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120474"/>
+        <updated>2026-12-15T15:54:36.000Z</updated>
+        <summary type="html"><![CDATA[Команда разработчиков Norma (aka Normahub) представила открытый проект Dictator Liberated. Это версия ИИ-агента Dictator от Telegram для Windows и Linux. Исходный код решения написан на Rust и опубликован под лицензией Apache License 2.0.
+ Читать далее]]></summary>
+        <author>
+            <name>denis-19</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HeimdallOS: зачем мы форкнули Talos Linux и что вошло в новый релиз]]></title>
+        <id>https://habr.com/ru/articles/1120472/</id>
+        <link href="https://habr.com/ru/articles/1120472/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120472"/>
+        <updated>2026-12-15T15:53:42.000Z</updated>
+        <summary type="html"><![CDATA[Talos Linux — одна из лучших операционных систем для Kubernetes (не все согласятся:). В ней нет оболочки и SSH, ноду целиком настраивают через API, защищённый взаимной TLS-аутентификацией (mTLS), а обновление ставится атомарно и откатывается, если что-то пошло не так. Многие крутят Talos в продакшене и рады, что существует такая операционная система.
+Недавно Георг Гаал (@gecube в телеграме) пришел ко мне в личку и предложил форкнуть Talos, что мы тут же и сделали, а форк назвали HeimdallOS. В этой статье я расскажу, зачем мы так поступили, как устроен проект, что вошло в только что вышедшую версию v1.15.0-heimdall.2, как перейти на неё с Talos или использовать наш набор патчей для оригинального Talos, не меняя всю систему. Кроме того, я подсвечу наши планы на будущее и как можно поучаствовать в работе над форком.
+ Читать далее]]></summary>
+        <author>
+            <name>TimurTukaev</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Как отличить продукт от коллективной галлюцинации отдела разработки]]></title>
+        <id>https://habr.com/ru/articles/1120456/</id>
+        <link href="https://habr.com/ru/articles/1120456/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120456"/>
+        <updated>2026-12-15T15:42:37.000Z</updated>
+        <summary type="html"><![CDATA[У одного моего заказчика, как выяснилось, был план моей работы на ближайшие четыре месяца. Месяц я буду делать ему новую фичу. Потом мы с ним ещё месяца три, с напильником и матом, будем подгонять готовое изделие под то, как у него на самом деле работают люди.
+В подробности этого календарного плана он меня посвятил, когда я его уже нарушил.
+На следующий день после того, как он попросил меня сделать эту фичу, я позвонил ему и предложил приступить к испытаниям. Он, конечно, обалдел. Я объяснил, что самой фичи ещё нет. Есть тренажёр. Мне бы посмотреть, как на нём будут работать. Глядишь, половину того, что я себе напридумывал, вообще делать не придётся.
+Тут он удивился ещё больше. Получалось, что я на второй день предложил ему начать сразу со второго месяца.
+ Читать далее]]></summary>
+        <author>
+            <name>lapinsa42</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kafka доставила событие дважды. Почему в PostgreSQL должна остаться одна запись]]></title>
+        <id>https://habr.com/ru/articles/1120470/</id>
+        <link href="https://habr.com/ru/articles/1120470/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120470"/>
+        <updated>2026-12-15T15:40:27.000Z</updated>
+        <summary type="html"><![CDATA[Что произойдёт, если Java-сервис создаст задачу в PostgreSQL и упадёт до фиксации Kafka offset? На примере финансового мониторинга разбираю, где возникает повтор, как transactional outbox и идемпотентный обработчик решают разные части задачи и какие сценарии отказа стоит проверить перед релизом.
+ Разобрать сценарий сбоя]]></summary>
+        <author>
+            <name>BackendJava</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Релиз DeepSeek-V4.1-Flash-1214: открытая модель сравнялась с GPT-6.2 Sol в агентных бенчмарках]]></title>
+        <id>https://habr.com/ru/companies/selectel/articles/1120424/</id>
+        <link href="https://habr.com/ru/companies/selectel/articles/1120424/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120424"/>
+        <updated>2026-12-15T15:30:57.000Z</updated>
+        <summary type="html"><![CDATA[14 декабря китайская лаборатория DeepSeek обновила V4.1-Flash до версии 1214. Архитектура и размер остались те же, что у октябрьской 1017. При этом в Terminal-Bench 4.1 результат вырос с 39,2 до 61,1, а в Terminal-Bench Science вчетверо, с 11,3 до 46,5. Веса снова выложены под лицензией MIT, а в API новая версия уже заменила старую.
+ Читать далее]]></summary>
+        <author>
+            <name>NastolniyShar (Selectel)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Как я урезал чтения Firestore при запуске Android-приложения и вынес медиа на свой VPS]]></title>
+        <id>https://habr.com/ru/articles/1120468/</id>
+        <link href="https://habr.com/ru/articles/1120468/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120468"/>
+        <updated>2026-12-15T15:25:34.000Z</updated>
+        <summary type="html"><![CDATA[В предыдущей статье я рассказывал о первых шести месяцах разработки социального трекера привычек Habit Tracker. После публикации приложение продолжило развиваться, и к версии 1.5.14 вылезли две практические проблемы: лишние чтения Firestore при каждом холодном старте и хранение фотографий.
+Заодно у проекта появился собственный сайт habittracker-app.ru со страницами приглашений для мессенджеров. В статье разбираю, как сократил чтения Firestore со 150-200 тысяч примерно до 30 документов на старте через единый слой RemoteDataSync, перенёс групповые WebP-пруфы на собственный VPS с защитой диска и настроил SSR-превью инвайтов на Astro 5.
+ Читать далее]]></summary>
+        <author>
+            <name>Voland_CoderMan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Копирайтинг на минималках, или как объяснить ИИ, что делает кнопка]]></title>
+        <id>https://habr.com/ru/companies/bothub/articles/1120462/</id>
+        <link href="https://habr.com/ru/companies/bothub/articles/1120462/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120462"/>
+        <updated>2026-12-15T15:21:04.000Z</updated>
+        <summary type="html"><![CDATA[На кнопке «Продолжить», по клику — POST /orders. Закупщик ждёт экран проверки, а у поставщика уже заказ на 80 упаковок плитки. Сравнила два запроса к ИИ и разобрала, что писать на экране, если сервер успел создать заказ, а ответ потерялся.  
+ Читать далее]]></summary>
+        <author>
+            <name>ELF19 (BotHub)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[«Опять из-за бегунов всё перекрыли». Посчитал экономический эффект марафонов для городов]]></title>
+        <id>https://habr.com/ru/articles/1119300/</id>
+        <link href="https://habr.com/ru/articles/1119300/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1119300"/>
+        <updated>2026-12-15T15:00:54.000Z</updated>
+        <summary type="html"><![CDATA[В начале декабря я бежал Шанхайский марафон, ради которого огромный мегаполис на полдня отдал центральные проспекты сорока тысячам бегунов, и поймал то же чувство, что и осенью в Лужниках. Изнутри стартового коридора большой забег выглядит праздником, а снаружи ограждений тот же день для многих звучит как «опять из-за бегунов всё перекрыли». Решил посчитать, сколько денег такие старты реально оставляют городам.
+Московский марафон 2026 года добавил к ВРП Москвы около 620 млн рублей. Если считать по логике публичных отчётов, выходит 3,3 млрд — в 5,4 раза больше. Разбираю, откуда берутся миллиарды в презентациях, какие деньги честно считать новыми для города и как выглядят в одной мере 21 марафон мира: средний старт из топ-50 Brand Finance даёт городу не $120 млн, а около $18 млн чистой добавленной стоимости.
+Отдельно оцениваю издержки Москвы за два дня перекрытий (от 18 до 241 млн рублей потерянного времени плюс работа городских служб) и проверяю на модели сценарий мейджора: с такой аудиторией и ценами уикенда Московский марафон приносил бы городу около 3,5 млрд рублей в год — почти вровень с Бостонским.
+ Читать далее]]></summary>
+        <author>
+            <name>nikitahudov</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Suno выпустила патч v6.1 и отметила главные ошибки v6]]></title>
+        <id>https://habr.com/ru/companies/selectel/articles/1120416/</id>
+        <link href="https://habr.com/ru/companies/selectel/articles/1120416/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120416"/>
+        <updated>2026-12-15T15:00:54.000Z</updated>
+        <summary type="html"><![CDATA[Компании редко ругают собственные модели в анонсах, но Suno сделала исключение. В посте про v6.1 она прямо назвала слабые места v6: глухой звук и деградацию качества в длинных песнях. По словам компании, именно на это пользователи жаловались чаще всего. 14 декабря вышло исправление — модели v6.1 и v6.1-wild. Обновление постепенно становится доступно платным подписчикам.
+ Читать далее]]></summary>
+        <author>
+            <name>NastolniyShar (Selectel)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Независимое ревью за 10 долларов: как я выбирал вторую модель для проверки кода]]></title>
+        <id>https://habr.com/ru/articles/1120454/</id>
+        <link href="https://habr.com/ru/articles/1120454/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120454"/>
+        <updated>2026-12-15T14:59:08.000Z</updated>
+        <summary type="html"><![CDATA[Я разрабатываю систему, которая помогает проводить сделки на бирже. Она обрабатывает заявки и следит за тем, сколько денег уже зарезервировано под каждую из них. Ошибка в этой части кода может стоить мне денег. В разработке я пользуюсь Hermes Agent и моделями OpenAI через Codex. Подписка у меня и так недешёвая. В её пределах я могу поручить модели написать код, покрыть его тестами, а потом попросить её же провести ревью. Вот с последним пунктом у меня и возникли сомнения.
+Приведу пример. Я передумал и отозвал разрешение на сделку. С какого момента эти деньги можно потратить на другую? В моей системе отказ от сделки и освобождение денег из резерва происходят по отдельности. Между этими событиями может прийти ещё одна заявка. Если вернуть деньги в доступный остаток сразу после отказа, одну и ту же сумму можно зарезервировать дважды.
+А теперь представьте, что модель ещё при обсуждении задачи решила, что отказ автоматически освобождает деньги. Она напишет код, который сразу вернёт сумму в доступный остаток, а следом напишет тест, который это проверит. Тест пройдёт. С какой стати при ревью в том же диалоге модель вдруг усомнится в исходной предпосылке? Мне захотелось дать этот код другой модели, желательно от другого разработчика. И посмотреть, что она скажет, если оставить за кадром всю переписку с автором.
+ Читать далее]]></summary>
+        <author>
+            <name>shkato</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Как поделить один GPU между несколькими LLM в Kubernetes и что получает каждая модель]]></title>
+        <id>https://habr.com/ru/companies/vktech/articles/1120432/</id>
+        <link href="https://habr.com/ru/companies/vktech/articles/1120432/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1120432"/>
+        <updated>2026-12-15T14:57:26.000Z</updated>
+        <summary type="html"><![CDATA[GPU — самый дорогой ресурс в кластере под языковые модели, а Kubernetes по умолчанию отдаёт его одной модели целиком. Модели на 7-8 млрд параметров хватает части памяти, и остальная память вместе с вычислительными блоками простаивает, пока нет запросов. Поэтому на один GPU хочется посадить несколько моделей или несколько реплик одной.
+GPU можно поделить тремя способами: по времени (time-slicing), через MPS (Multi-Process Service) или через MIG (Multi-Instance GPU). Узел при любом из них показывает одно и то же число устройств, и разница выясняется только в работе: при разделении по времени один под может забрать всю память, при MPS сбой одной задачи задевает остальные, а MIG изолирует доли, но раскладку нужно выбирать заранее. В статье я сравню способы по замерам Selectel, Red Hat и разбору на ITNEXT, а потом посчитаю, какая доля нужна каждой модели. Расчёт я сделал сам по архитектуре моделей и сверил с логом опубликованного замера. Для долей GPU в Cloud Containers (Managed Kubernetes VK Cloud) покажу, как с ними работают Ollama и vLLM и какая доля подходит каждому движку.
+ Читать далее]]></summary>
+        <author>
+            <name>GRADDATA (VK Tech)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tesla получила одобрение на запуск системы помощи водителю по всему Евросоюзу — до этого она была доступна в отдельных странах ЕС]]></title>
+        <id>3323901</id>
+        <link href="https://vc.ru/transport/3323901-tesla-odobrenie-sistemy-pomoshchi-voditelyu-v-evrosoyuze?from=rss"/>
+        <updated>2026-12-15T13:20:17.000Z</updated>
+        <summary type="html"><![CDATA[Компания сможет начать развёртывание технологии в начале 2027 года.]]></summary>
+        <author>
+            <name>Данила Бычков</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Лидер Ubuntu Studio и Edubuntu ушёл из проекта из-за несогласия с политикой Ubuntu]]></title>
+        <id>https://www.opennet.ru/opennews/art.shtml?num=66925</id>
+        <link href="https://www.opennet.ru/opennews/art.shtml?num=66925"/>
+        <updated>2026-12-15T12:20:21.000Z</updated>
+        <summary type="html"><![CDATA[Эрих Айкмайер (Erich Eickmeyer) снял с себя полномочия технического лидера проектов Ubuntu Studio и Edubuntu из-за несправедливого снятия его кандидатуры в управляющий совет. В качестве причины отказа было упомянуто нарушение кодекса поведения (Code of Conduct) из-за раскрытия Эрихом частной переписки и попыток предоставления статуса участников проекта для жены и сына  в обход установленных процедур. Эрих отверг данные обвинения и указал, что решение приняли даже не удостоверившись в их истинности.]]></summary>
+        <author>
+            <name>OpenNews.opennet.ru: Общая лента новостей</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ЕЦБ представил первый с 2002 года масштабный редизайн банкнот евро]]></title>
+        <id>3323057</id>
+        <link href="https://vc.ru/money/3323057-ecb-reddizajn-banknot-evro-s-simvolikoj-prirody?from=rss"/>
+        <updated>2026-12-15T09:59:46.000Z</updated>
+        <summary type="html"><![CDATA[Первые купюры введут в обращение в начале 2030-х. Старые выводить из оборота пока не планируют.]]></summary>
+        <author>
+            <name>Полина Лааксо</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Уоррен Баффетт завещал «примерно двум десяткам» сотрудников штаб-квартиры Berkshire Hathaway по $100 тысяч]]></title>
+        <id>3323221</id>
+        <link href="https://vc.ru/money/3323221-uorren-baffett-zaveshal-sotrudnikam-berkshire-hathaway?from=rss"/>
+        <updated>2026-12-15T09:54:49.000Z</updated>
+        <summary type="html"><![CDATA[Большую часть своего состояния — более $153 млрд — миллиардер распорядился направить на благотворительность.]]></summary>
+        <author>
+            <name>Данила Бычков</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Joby Aviation провела первые испытательные полёты аэротакси в Дубае — оно преодолело 32 км за десять минут]]></title>
+        <id>3323047</id>
+        <link href="https://vc.ru/transport/3323047-joby-aviation-ispytatelnye-polyoty-aerotaksi-v-dubae?from=rss"/>
+        <updated>2026-12-15T08:57:43.000Z</updated>
+        <summary type="html"><![CDATA[Коммерческий запуск сервиса запланирован на 2027 год.]]></summary>
+        <author>
+            <name>Данила Бычков</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Релиз FreeBSD 15.2 с переходом на pkgbase для установки базовой системы]]></title>
+        <id>https://www.opennet.ru/opennews/art.shtml?num=66922</id>
+        <link href="https://www.opennet.ru/opennews/art.shtml?num=66922"/>
+        <updated>2026-12-15T07:14:24.000Z</updated>
+        <summary type="html"><![CDATA[После шести месяцев разработки представлен релиз FreeBSD 15.2. Установочные сборки подготовлены для архитектур amd64, aarch64, armv7, powerpc64, powerpc64le  и riscv64. Дополнительно поставляются сборки для систем виртуализации (QCOW2, VHD, VMDK, raw) и облачных окружений Amazon EC2, Google Compute Engine и Vagrant. Выпуск FreeBSD 15.2 будет поддерживаться до 30 сентября 2027 года, а обновления для ветки 15.x будут выпускаться до 31 декабря 2029 года.]]></summary>
+        <author>
+            <name>OpenNews.opennet.ru: Общая лента новостей</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[День 1756: Минфин внёс в Госдуму поправки об освобождении сделок с USDT от НДС]]></title>
+        <id>3322447</id>
+        <link href="https://vc.ru/money/3322447-minfin-osvobozhdenie-sdelok-s-usdt-ot-nds?from=rss"/>
+        <updated>2026-12-15T05:21:34.000Z</updated>
+        <summary type="html"><![CDATA[Собираем новости, события и мнения о рынках, банках и реакциях компаний.]]></summary>
+        <author>
+            <name>Евгения Евсеева</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Выпуск JabRef 6.0, системы управления библиографической информацией]]></title>
+        <id>https://www.opennet.ru/opennews/art.shtml?num=66920</id>
+        <link href="https://www.opennet.ru/opennews/art.shtml?num=66920"/>
+        <updated>2026-12-15T04:19:13.000Z</updated>
+        <summary type="html"><![CDATA[После двух с половиной лет разработки состоялся релиз  JabRef 6.0,  приложения для управления библиографической информацией с поддержкой форматов BibTeX и BibLaTeX. JabRef оптимизирует работу с источниками, цитированием и ссылками при подготовке научных документов, позволяет искать библиографические данные в различных каталогах (CrossRef, Google Scholar, IEEE Xplore, PubMed, arXiv, Springer и т.п.),  извлекать метаданные из PDF-файлов, группировать источники в иерархические коллекции, вести базу научных публикаций, верифицировать  и дополнять библиографические данные. Код написан на языке Java и распространяется под лицензией MIT.]]></summary>
+        <author>
+            <name>OpenNews.opennet.ru: Общая лента новостей</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Уязвимости в WiFi-маршрутизаторах на чипах Mediatek, позволяющие обойти аутентификацию WPA2 и WPA3]]></title>
+        <id>https://www.opennet.ru/opennews/art.shtml?num=66919</id>
+        <link href="https://www.opennet.ru/opennews/art.shtml?num=66919"/>
+        <updated>2026-12-14T17:20:43.000Z</updated>
+        <summary type="html"><![CDATA[В проприетарном драйвере mt_wifi к чипам Mediatek, применяемом в некоторых моделях беспроводных маршрутизаторов GL.iNet, ASUS, Xiaomi, TP-Link и Cudy, выявлена серия уязвимостей, получивших кодовое имя SAEnguine.  Наиболее опасные из проблем позволяют без знания пароля подключиться к беспроводным сетям, использующим технологию защиты WPA2 и WPA3. Доступны прототипы эксплоитов. Проблемы пока остаются не исправленными в прошивках. В качестве обходного способа защиты рекомендуется установить OpenWrt вместо штатной прошивки.]]></summary>
+        <author>
+            <name>OpenNews.opennet.ru: Общая лента новостей</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[92% опрошенных используют AI в CMS, а 6% доверяют публикацию AI-агентам]]></title>
+        <id>https://www.opennet.ru/opennews/art.shtml?num=66917</id>
+        <link href="https://www.opennet.ru/opennews/art.shtml?num=66917"/>
+        <updated>2026-12-14T16:28:31.000Z</updated>
+        <summary type="html"><![CDATA[Подведены итоги инициативы "State of CMS", в результате которой были опрошены web-разработчики (67.7%), дизайнеры (6.5%), редакторы (4.1%) и пользователи систем управления контентом. Из 291 опрошенных 92% используют AI-инструменты при работе с CMS.  6% заявили, что полностью доверяют AI-агентам публикацию контента, 14% - допускают применение AI-агентов для мелких публикаций, 63%, что могли бы доверить AI-агенту только создание черновиков, требующих ручной проверки, а 17% никогда бы не доверили AI-агенту внесение изменений на сайте.]]></summary>
+        <author>
+            <name>OpenNews.opennet.ru: Общая лента новостей</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Сервис для управления базами данных ClickHouse привлёк $500 млн при оценке в $25 млрд]]></title>
+        <id>3321479</id>
+        <link href="https://vc.ru/services/3321479-clickhouse-privlekel-investicii-ot-goldman-sachs?from=rss"/>
+        <updated>2026-12-14T16:28:27.000Z</updated>
+        <summary type="html"><![CDATA[Для сравнения: в январе 2026 года разработчик привлёк деньги при оценке в $15 млрд.]]></summary>
+        <author>
+            <name>Таня Боброва</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[«Альфа-банк» выпустил новое приложение для iOS под названием «Life Compass: цели и баланс»]]></title>
+        <id>3321356</id>
+        <link href="https://vc.ru/money/3321356-alfa-bank-prilozhenie-life-compass-ios?from=rss"/>
+        <updated>2026-12-14T15:08:00.000Z</updated>
+        <summary type="html"><![CDATA[С «кастомизацией и ИИ-агентами».]]></summary>
+        <author>
+            <name>Ася Карпова</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[«Цель — не допустить, чтобы из-за небольшой группы пользователей стоимость услуг поднялась для всех абонентов»: в Минцифры объяснили планы ограничить зарубежный интернет-трафик]]></title>
+        <id>3320830</id>
+        <link href="https://vc.ru/services/3320830-mintsifry-ogranichit-mezhdunarodnyy-trafik?from=rss"/>
+        <updated>2026-12-14T12:40:46.000Z</updated>
+        <summary type="html"><![CDATA[О том, что ведомство может получить право устанавливать лимит на международный трафик мобильных абонентов и плату за его превышение, писал «Ъ».]]></summary>
+        <author>
+            <name>Таня Боброва</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Офлайн-сплит для киосков «Бургер Кинг Россия»: как мы снизили порог обнаружимого эффекта с 5-10% до 1%]]></title>
         <id>https://habr.com/ru/companies/avito/articles/1119768/</id>
@@ -19893,838 +20620,6 @@ ARTEX был опубликован в открытом доступе на GitH
         <summary type="html"><![CDATA[Они называют отставку поспешной и отмечают его долгую и «исключительно успешную» работу во главе Nvidia.]]></summary>
         <author>
             <name>Артур Томилко</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[День 1727: треть российских компаний не собирается выплачивать сотрудникам тринадцатую зарплату по итогам 2026 года]]></title>
-        <id>3257586</id>
-        <link href="https://vc.ru/money/3257586-trety-rossiyskih-kompaniy-ne-vyplatit-trinadtsatuyu-zarplatu?from=rss"/>
-        <updated>2026-11-16T05:25:00.000Z</updated>
-        <summary type="html"><![CDATA[Собираем новости, события и мнения о рынках, банках и реакциях компаний.]]></summary>
-        <author>
-            <name>Артур Томилко</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Уязвимость в uBlock Origin, позволяющая подставить JаvaScript-код на чужие сайты]]></title>
-        <id>https://www.opennet.ru/opennews/art.shtml?num=66699</id>
-        <link href="https://www.opennet.ru/opennews/art.shtml?num=66699"/>
-        <updated>2026-11-16T05:21:48.000Z</updated>
-        <summary type="html"><![CDATA[В браузерном дополнении для блокирования нежелательного контента uBlock Origin выявлена  уязвимость (CVE не назначен), позволяющая добавить новый фильтр, действующий на других сайтах.  Фильтры подставляют на страницы JavaScript-код, что даёт возможность атакующему выполнить свой JavaScript-код в контексте любого сайта. Для совершения атаки достаточно, чтобы пользователь кликнул на странице злоумышленника. Выполнение JavaScript кода в контексте чужого сайта позволяет перехватывать вводимые пользователем конфиденциальные данные и подменять информацию на страницах, например, заменять номера криптокошельков и ссылки для загрузки. Проблема устранена в выпуске uBlock Origin 1.76.0.]]></summary>
-        <author>
-            <name>OpenNews.opennet.ru: Общая лента новостей</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Abyss Tasks | GitHub | Reddit  Я обожаю плагин Tasks. Думаю, что по количеству нажатых чекбоксов в Obsidian я уже давно...]]></title>
-        <id>https://habr.com/ru/articles/1102440/</id>
-        <link href="https://habr.com/ru/articles/1102440/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1102440"/>
-        <updated>2026-11-16T04:39:13.000Z</updated>
-        <summary type="html"><![CDATA[Abyss Tasks | GitHub | Reddit
-Я обожаю плагин Tasks. Думаю, что по количеству нажатых чекбоксов в Obsidian я уже давно обошёл Todoist. Хотя последний был центром моего мира многие годы.
-Но время идёт. Obsidian всё сильнее и сильнее захватывает моё интеллектуальное пространство. Компетенции в разработке растут, и отдавать свои данные облачным серверам уже не так уж и хочется. Особенно-то в нашей конъюнктуре…
-Вы уже видели обзор моего плагина, который где-то вдохновлён Todoist и TickTick, где-то Linear, а где-то самим Obsidian.
-С того времени я добавил новые функции, но фундамент всё тот же. Задачи записываются в заметках где угодно в обычном MD-формате:
- Читать дальше →]]></summary>
-        <author>
-            <name>flowing_abyss</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[В «Дзен» сообщили о штатной работе сервиса после того, как пользователи зафиксировали сбой]]></title>
-        <id>https://habr.com/ru/articles/1108168/</id>
-        <link href="https://habr.com/ru/articles/1108168/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108168"/>
-        <updated>2026-11-16T04:33:03.000Z</updated>
-        <summary type="html"><![CDATA[Платформа «Дзен» в России работает в штатном режиме, сообщили СМИ представители ресурса. Жалобы от пользователей из РФ на проблемы в работе «Дзена» начали поступать 15 ноября около 20:15 мск. Сайт площадки был недоступен, в браузере показывалась ошибка HTTP ERROR 599 (фиксировался таймаут TLS-хендшейка и недоступность сети - Network is unreachable).
- Читать далее]]></summary>
-        <author>
-            <name>denis-19</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SVP Lattice Semiconductor Правин Десейл продал акций на $228 021]]></title>
-        <id>https://ru.investing.com/news/insider-trading-news/article-93CH-3471575</id>
-        <link href="https://ru.investing.com/news/insider-trading-news/article-93CH-3471575"/>
-        <updated>2026-11-16T04:32:53.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ascent Solar: доходы, прибыль оказались ниже прогнозов в Q3]]></title>
-        <id>https://ru.investing.com/news/earnings/article-3471574</id>
-        <link href="https://ru.investing.com/news/earnings/article-3471574"/>
-        <updated>2026-11-16T04:28:10.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sunshine Biopharma: доходы оказались ниже прогнозов, прибыльa обогнал ожидания в Q3]]></title>
-        <id>https://ru.investing.com/news/earnings/article-3471573</id>
-        <link href="https://ru.investing.com/news/earnings/article-3471573"/>
-        <updated>2026-11-16T04:22:21.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[Перевод] Дешевле $10 000 VNA выше 10 ГГц не найти. Я собрал свой до 15 ГГц за $475]]></title>
-        <id>https://habr.com/ru/articles/1108166/</id>
-        <link href="https://habr.com/ru/articles/1108166/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108166"/>
-        <updated>2026-11-16T04:20:39.000Z</updated>
-        <summary type="html"><![CDATA[Без работы с S-параметрами не обходится проектирование электроники на гигагерцах, а векторный анализатор цепей, который их меряет, даже в самых дешёвых моделях выше 10 ГГц стоит больше десяти тысяч долларов. Популярные nanoVNA и LibreVNA ограничены несколькими гигагерцами и полутора или тремя приёмниками. Автор оригинала, инженер Henrik Forstén, собрал уже третий свой VNA: два порта, четыре приёмника, диапазон источника от 10 МГц до 15 ГГц, развязка больше 120 дБ. Компоненты обошлись в $300, пять плат — в $100, фрезерованный алюминиевый корпус — в $75, без налогов и доставки. Он рассказывает, почему отказался от переключателя портов в пользу двух микросхем ФАПЧ, как зазор меньше миллиметра у разъёма SMA поднял утечку до −70 дБ и чем его закрыл, и сравнивает свои измерения полосового фильтра с коммерческим прибором.
- Читать далее]]></summary>
-        <author>
-            <name>opium</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kaynes Technology: акции упали на 15% после слабых результатов]]></title>
-        <id>https://ru.investing.com/news/transcripts/article-93CH-3471572</id>
-        <link href="https://ru.investing.com/news/transcripts/article-93CH-3471572"/>
-        <updated>2026-11-16T04:15:25.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Почему акции New World Development рухнули сегодня?]]></title>
-        <id>https://ru.investing.com/news/stock-market-news/article-93CH-3471571</id>
-        <link href="https://ru.investing.com/news/stock-market-news/article-93CH-3471571"/>
-        <updated>2026-11-16T04:11:53.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Гонконгская биржа запустила первый индекс офшорных облигаций в юанях]]></title>
-        <id>https://ru.investing.com/news/stock-market-news/article-93CH-3471570</id>
-        <link href="https://ru.investing.com/news/stock-market-news/article-93CH-3471570"/>
-        <updated>2026-11-16T04:11:23.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jubilant Pharmova превысила прогноз по доходу, акции выросли]]></title>
-        <id>https://ru.investing.com/news/transcripts/article-93CH-3471569</id>
-        <link href="https://ru.investing.com/news/transcripts/article-93CH-3471569"/>
-        <updated>2026-11-16T04:08:14.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Консультант Bridgford Foods Аллан Бриджфорд купил акции на $77]]></title>
-        <id>https://ru.investing.com/news/insider-trading-news/article-93CH-3471566</id>
-        <link href="https://ru.investing.com/news/insider-trading-news/article-93CH-3471566"/>
-        <updated>2026-11-16T04:02:12.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Почему акции Akeso обвалились сегодня]]></title>
-        <id>https://ru.investing.com/news/stock-market-news/article-93CH-3471565</id>
-        <link href="https://ru.investing.com/news/stock-market-news/article-93CH-3471565"/>
-        <updated>2026-11-16T03:59:50.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Почему растут акции Southern Cross Electrical Engineering?]]></title>
-        <id>https://ru.investing.com/news/stock-market-news/article-93CH-3471564</id>
-        <link href="https://ru.investing.com/news/stock-market-news/article-93CH-3471564"/>
-        <updated>2026-11-16T03:35:33.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Рейтинг языков программирования TIOBE в ноябре 2026 года: Rust уступал место Go в топ-10, а Dart вытеснил Julia в топ-20]]></title>
-        <id>https://habr.com/ru/articles/1108092/</id>
-        <link href="https://habr.com/ru/articles/1108092/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108092"/>
-        <updated>2026-11-16T02:41:26.000Z</updated>
-        <summary type="html"><![CDATA[Авторы индекса TIOBE опубликовали октябрьский рейтинг популярных языков программирования. Несколько позиций рейтинга претерпели изменения с начала 2026 года. Текущий топ-20: 1 — Python. 2 — C. 3 — Java. 4 — C++. 5 — C#. 6 — JavaScript. 7 — R. 8 — SQL. 9 — Visual Basic. 10 — Go. 11 — Rust. 12 — PHP. 13 — Fortran. 14 — Scratch. 15 — Perl. 16 — Matlab. 17 — Assembly, 18 — Swift, 19 — Delphi и 20 — Dart. TIOBE не определяет «лучший» язык программирования и не показывает, на каком языке написано наибольшее количество строк кода. Этот индекс можно использовать, чтобы проверить, насколько актуальны ваши навыки программирования, или принять стратегическое решение о выборе языка программирования при разработке новой программной системы.
- Читать далее]]></summary>
-        <author>
-            <name>denis-19</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Представлена утилита Roomy для поиска на ПК с Windows наиболее потребляемых ресурсы хранилища компонентов]]></title>
-        <id>https://habr.com/ru/articles/1108012/</id>
-        <link href="https://habr.com/ru/articles/1108012/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108012"/>
-        <updated>2026-11-16T02:17:11.000Z</updated>
-        <summary type="html"><![CDATA[Разработчик под ником krezio совместно с Claude выпустил открытый проект под названием Roomy. Это инструмент на С# и HTML, который умеет искать на ПК с Windows компоненты и элементы, которые больше всех в системе потребляют ресурсы хранилища, а также помогает удалять ненужные файлы без последствий и потери важных данных. Проект опубликован на GitHub под лицензией MIT.
- Читать далее]]></summary>
-        <author>
-            <name>denis-19</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Вышло обновление Phiola 2.15 — открытого портативного мультиплатформенного аудиоплеера с поддержкой скриптов]]></title>
-        <id>https://habr.com/ru/articles/1108006/</id>
-        <link href="https://habr.com/ru/articles/1108006/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108006"/>
-        <updated>2026-11-16T02:05:31.000Z</updated>
-        <summary type="html"><![CDATA[В середине ноября 2026 года состоялся выпуск обновления открытого проекта Phiola 2.15. Это портативный аудиоплеер/рекордер со встроенными кодеками, поддержкой скриптов и воспроизведением на Windows, Linux и Android.
- Читать далее]]></summary>
-        <author>
-            <name>denis-19</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Хватит жечь токены на поиск файлов: как QMD помогает кодинг-агентам экономить до 40%]]></title>
-        <id>https://habr.com/ru/articles/1108142/</id>
-        <link href="https://habr.com/ru/articles/1108142/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108142"/>
-        <updated>2026-11-16T00:00:14.000Z</updated>
-        <summary type="html"><![CDATA[Я заметил что кодинг агенты перед выполнением задачи запускают "find, rg --files, glob" для поиска файлов и нужных классов и модулей. Потом поиск по содержимому файлов через "rg, grep". И на это сжигается много токенов. И я решил проверить можно ли сэкономить на токенах используя семантический поиск вместо всего выше перечисленного. Если локальный GPU простаивает, почему бы тогда на нем семантический поиск не гонять.
- Читать далее]]></summary>
-        <author>
-            <name>igumnov</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Тихая делегация: карта рисков агентного ИИ на реальных примерах]]></title>
-        <id>https://habr.com/ru/articles/1108122/</id>
-        <link href="https://habr.com/ru/articles/1108122/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108122"/>
-        <updated>2026-11-15T22:06:19.000Z</updated>
-        <summary type="html"><![CDATA[Кому: руководителям, принимающим решения, специалистам по управлению рисками и всем, кто понимает, что технологические угрозы редко выглядят как в кино.
- Читать далее]]></summary>
-        <author>
-            <name>gvrax</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Наблюдаем, как Windows XP разговаривает с железом: эмулятор x86 в одном HTML-файле]]></title>
-        <id>https://habr.com/ru/articles/1108150/</id>
-        <link href="https://habr.com/ru/articles/1108150/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108150"/>
-        <updated>2026-11-15T21:52:06.000Z</updated>
-        <summary type="html"><![CDATA[Ранее я уже рассказывал о своих проектах для изучения низкого уровня, выполненных в виде одного HTML-файла и работающих офлайн: дизассемблер (5 платформ), ассемблер с поддержкой HLA64 и эмулятор процессора с пошаговой отладкой.
-Сегодня в копилку добавлен еще один проект: виртуальная машина, которая запускает настоящую Windows XP прямо в браузере. Как обычно, все в одном HTML-файле.
-Но фишка не в этом. Эмуляторы Windows XP в браузере уже делали много раз, и никого этим не удивить. Здесь же мы сможем наблюдать, как Windows XP общается с железом: что передает железу и что железо отвечает операционной системе.
- Читать далее]]></summary>
-        <author>
-            <name>codecity</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Resist List: список тех, кто бросает вызов ИИ]]></title>
-        <id>https://habr.com/ru/articles/1108152/</id>
-        <link href="https://habr.com/ru/articles/1108152/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108152"/>
-        <updated>2026-11-15T21:44:59.000Z</updated>
-        <summary type="html"><![CDATA[20 мая 2026 года Карен Хао, журналистка и автор книги «Империя ИИ», совместно с исследователями и правозащитниками представила AI Resist List — проект, который рассказывает об актах сопротивления существующей модели развития ИИ‑индустрии. Я решил рассказать об этом списке, поскольку в русскоязычном пространстве он практически не получил внимания.
-В основе проекта лежит борьба с представлением о том, что существующая модель развития и повсеместного внедрения искусственного интеллекта неизбежна. Журналистка подчёркивает, что такая риторика исключает возможность открытой дискуссии, концентрирует власть и ресурсы в руках небольшой группы людей и защищает корпорации от ответственности.
- Читать далее]]></summary>
-        <author>
-            <name>sanyasamineva</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Изъяны маркетолога — Какие они бывают и что с ними делать]]></title>
-        <id>https://habr.com/ru/articles/1108148/</id>
-        <link href="https://habr.com/ru/articles/1108148/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108148"/>
-        <updated>2026-11-15T21:27:00.000Z</updated>
-        <summary type="html"><![CDATA[Я работаю в маркетинге и с маркетологами 14 лет. 
-По моим наблюдениям, у систематично плохой работы есть причина - изъян внутри маркетолога. Изъян накладывает своей отпечаток на все аспекты работы маркетолога.
-Они не дают нам делать работу ещё лучше, развиваться и расти в карьере.
-Для себя я составил личный топ и рекомендации, как с ними работать.
- Читать далее]]></summary>
-        <author>
-            <name>MINDINMAP</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Счётчик Гейгера и космические лучи: 46 суток наблюдений за редким эффектом]]></title>
-        <id>https://habr.com/ru/articles/1108140/</id>
-        <link href="https://habr.com/ru/articles/1108140/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108140"/>
-        <updated>2026-11-15T20:31:41.000Z</updated>
-        <summary type="html"><![CDATA[Дневник одного эксперимента. В сентябре–ноябре 2026 года я записывал непрерывный счёт радиоактивного источника на самодельной установке в Московской области и искал, от чего может зависеть скорость ядерного распада. Поискал — и нашёл кое-что неожиданное. Это рассказ о том, что именно, и почему я пока не готов называть это открытием. 
-Сразу скажу, что я не претендую на профессиональное занятие наукой, а занимаюсь научными экспериментами исключительно, как хобби. Поэтому, способ обнародования результатов этих занятий я волен выбирать самостоятельно. 
- Читать далее]]></summary>
-        <author>
-            <name>videoelektronic</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Вороны справляются с визуальной задачей на движение в два раза быстрее, чем люди и обезьяны]]></title>
-        <id>https://habr.com/ru/articles/1108130/</id>
-        <link href="https://habr.com/ru/articles/1108130/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108130"/>
-        <updated>2026-11-15T20:07:37.000Z</updated>
-        <summary type="html"><![CDATA[Вороны в эксперименте с классической визуальной задачей справились с ней примерно в два раза быстрее, чем люди и обезьяны. Двум чёрным воронам (Corvus corone) требовалось в среднем всего 235 миллисекунд, чтобы обнаружить направление движения точек среди шума на экране и зафиксировать свой выбор с минимальным количеством ошибок. Филипп Шмидбауэр и профессор Андреас Нидер из Института нейробиологии Тюбингенского университета опубликовали исследование в журнале Science, в котором показывают, как эта скорость отражается в активности нервных клеток в мозге вороны.
-В задании животные должны были распознать, перемещаются ли движущиеся точки на сенсорном мониторе преимущественно влево или вправо. Вороны указывали свой выбор, прикасаясь к точке слева или справа от анимации. «Даже в случае трудно распознаваемых моделей движения их выбор был лучше случайного уровня», — сообщает Филипп Шмидбауэр. «Когда распознавать движение было легко, они достигли уровня точности почти 100 процентов».
- Читать далее]]></summary>
-        <author>
-            <name>SLY_G</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Вселенные — ловушки, и нарушение антропного принципа]]></title>
-        <id>https://habr.com/ru/articles/1108114/</id>
-        <link href="https://habr.com/ru/articles/1108114/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108114"/>
-        <updated>2026-11-15T19:28:48.000Z</updated>
-        <summary type="html"><![CDATA[Многое из того, что в нашем мире есть, мы воспринимаем, как должное. Через тернии — к звездам! Но что, если путь на каком-то этапе закрыт? Что, если некоторые этапы эволюции, через которые мы прошли в нашем мире, в альтернативной вселенной в принципе невозможны? 
-Под альтернативной вселенной ниже я понимаю либо нашу вселенную с другими параметрами Стандартной Модели, либо вселенную с другими физическими законами. Собственно, этот путь очень интересен, я его называю «физика наоборот». Есть «математика наоборот» (reverse mathematics) — она не доказывает теоремы, а изучает, какие аксиоматические системы нужны, чтобы доказать какое-либо утверждение (как правило, насколько минимально сильные аксиоматические системы нужны для доказательства). Физика наоборот это конструктор. Мы меняем законы и смотрим, зажглись ли звезды, какова химия, возможна ли жизнь.
- Читать далее]]></summary>
-        <author>
-            <name>Tzimie</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Имитационное моделирование (DES), часть 2: как очереди съедают прибыль]]></title>
-        <id>https://habr.com/ru/articles/1108104/</id>
-        <link href="https://habr.com/ru/articles/1108104/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108104"/>
-        <updated>2026-11-15T19:06:22.000Z</updated>
-        <summary type="html"><![CDATA[Это вторая, практическая часть статьи на тему имитационного моделирования бизнес-процессов. В первой я разбирал, почему интуиция, Excel и красивые схемы «как есть → как будет» не работают для процессов с очередями — и что вместо них умеет дискретно-событийная симуляция (DES). Обещал кейс. Вот он: автосервис, у которого по отчётам всё хорошо, и который на самом деле каждый месяц молча теряет миллион рублей прибыли и не переживёт ближайший сезон. С цифрами, провалившимися гипотезами и решением.
- Читать далее]]></summary>
-        <author>
-            <name>UvarovAlexey</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Выпуск eCat 4.5.0, эмулятора советских ретрокомпьютеров]]></title>
-        <id>https://www.opennet.ru/opennews/art.shtml?num=66696</id>
-        <link href="https://www.opennet.ru/opennews/art.shtml?num=66696"/>
-        <updated>2026-11-15T18:31:43.000Z</updated>
-        <summary type="html"><![CDATA[Доступен релиз проекта eCat 4.5.0, позволяющего  эмулировать старые советские персональные компьютеры и периферийные устройства к ним, такие как дисководы, картриджи, магнитофоны и джойстики. Эмулируется только аппаратное обеспечение, а загрузчики, прошивки и операционные системы используются оригинальные, те же, что поставлялись в настоящих компьютерах. Настройка осуществляется через графический интерфейс, а образы ПЗУ загружаются из предоставляемой коллекции. Код написан на C/C++ и распространяется под лицензией GPLv3. Проект развивается с 2023 года. Сборки формируются для Linux, macOS и Windows. Поддерживается сборка в WebAssembly, на основе которой запущена online-версия для работы в браузере.]]></summary>
-        <author>
-            <name>OpenNews.opennet.ru: Общая лента новостей</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Slyber SFU Server — WebRTC медиароутер для звонков, вебинаров и ИИ ботов]]></title>
-        <id>https://habr.com/ru/articles/1108112/</id>
-        <link href="https://habr.com/ru/articles/1108112/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108112"/>
-        <updated>2026-11-15T18:14:27.000Z</updated>
-        <summary type="html"><![CDATA[Привет Хабр! 👋
-В этом обзоре я простым языком расскажу, что такое Slyber SFU Server зачем он нужен, как устроен внутри и какие задачи он решает.
-Slyber SFU Server — это сервер селективной маршрутизации аудио, видео и данных в реальном времени, написанный на Go. Он поставляется в виде одного бинарного файла без внешних зависимостей и закрывает задачи групповых видеоконференций, звонков 1 на 1 и голосовых диалогов с ИИ агентами. Также есть возможность установки через Docker одной командой.
- Читать далее]]></summary>
-        <author>
-            <name>Ekhidirov</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Проект borland-reborn воссоздал исходный код компилятора Borland C++ 2.0]]></title>
-        <id>https://www.opennet.ru/opennews/art.shtml?num=66695</id>
-        <link href="https://www.opennet.ru/opennews/art.shtml?num=66695"/>
-        <updated>2026-11-15T18:08:46.000Z</updated>
-        <summary type="html"><![CDATA[Энтузиасты смогли воссоздать исходный код на языке Си компилятора и препроцессора  Borland C++ 2.0 на основе анализа исполняемых файлов, выпущенных в 1991 году для MS-DOS. В результате компиляции воссозданного кода формируются исполняемые файлы BCC.EXE и CPP.EXE, байт в байт совпадающие с оригиналами.]]></summary>
-        <author>
-            <name>OpenNews.opennet.ru: Общая лента новостей</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Массовая декомпиляция игр и ПО]]></title>
-        <id>https://habr.com/ru/companies/globalsign/articles/1108102/</id>
-        <link href="https://habr.com/ru/companies/globalsign/articles/1108102/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108102"/>
-        <updated>2026-11-15T17:32:06.000Z</updated>
-        <summary type="html"><![CDATA[Нейронные модели сильно повлияли на программную разработку, информационную безопасность и смежные отрасли. Влияние идёт по нескольким векторам, но одно из самых опасных явлений — массовая декомпиляция закрытого проприетарного ПО.
-Это явление невозможно игнорировать, ведь из-за обратной разработки проприетарных программ многие могут пострадать. Хотя есть и положительная сторона.
- Читать далее]]></summary>
-        <author>
-            <name>GlobalSign_admin (GlobalSign)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Пассворк сравнил себя с ОднимКлючом. Что пошло не так?]]></title>
-        <id>https://habr.com/ru/companies/abp2b/articles/1108100/</id>
-        <link href="https://habr.com/ru/companies/abp2b/articles/1108100/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108100"/>
-        <updated>2026-11-15T17:28:29.000Z</updated>
-        <summary type="html"><![CDATA[Недавно на сайте Пассворка вышла статья, в которой они сравнили свой продукт с нашим менеджером паролей ОдинКлюч.
-Я скептически отношусь к публичным техническим сравнениям, которые компании проводят сами, особенно когда сравнивают собственный продукт с конкурентами. Слишком велик соблазн показать свои преимущества и не заметить чужие. И тут, кажется, этому соблазну поддались.
-Давайте разбирать детали, но сначала отмечу, что…
- Читать далее]]></summary>
-        <author>
-            <name>abp2b (АБП2Б)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Четыре символа мимо SSRF-фильтра: зона IPv6 и netip.Prefix.Contains в Go]]></title>
-        <id>https://habr.com/ru/articles/1108098/</id>
-        <link href="https://habr.com/ru/articles/1108098/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108098"/>
-        <updated>2026-11-15T17:27:33.000Z</updated>
-        <summary type="html"><![CDATA[11 ноября опубликовали обход защиты от SSRF в Gotenberg: адрес [::] блокировался, а [::%251] проходил и открывал сервисы на localhost. Причина не в Gotenberg, а в том, как netip.Prefix.Contains и IsUnspecified в Go обращаются с зоной IPv6, и такая же проверка живёт во многих сервисах с вебхуками и превью ссылок. Воспроизводим утечку на маленьком сервисе, чиним в три шага и закрываем тестом.
- Читать далее]]></summary>
-        <author>
-            <name>nikita-practice</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[Перевод] Как выглядит новый офис Databricks в Амстердаме: фоторепортаж 2026]]></title>
-        <id>https://habr.com/ru/articles/1108094/</id>
-        <link href="https://habr.com/ru/articles/1108094/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108094"/>
-        <updated>2026-11-15T17:07:14.000Z</updated>
-        <summary type="html"><![CDATA[Побывал на открытии нового офиса Databricks в Амстердаме, что интересного и необычного в нём и какие преимущества даёт статус Databricks MVP при посещении. Небольшой фоторепортаж.
- Читать далее]]></summary>
-        <author>
-            <name>protmaks</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[День 1726: из налоговых поправок исключили условие, которое могло лишить ИТ-компанию льготной ставки за несдачу бухотчётности]]></title>
-        <id>3257027</id>
-        <link href="https://vc.ru/money/3257027-minfin-isklyuchil-uslovie-dlya-it-kompaniy-po-nalogu-na-pribyl?from=rss"/>
-        <updated>2026-11-15T17:04:28.000Z</updated>
-        <summary type="html"><![CDATA[Собираем новости, события и мнения о рынках, банках и реакциях компаний.]]></summary>
-        <author>
-            <name>Полина Лааксо</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beget: восстановление инфраструктуры продолжается, DDoS‑атака не повлияла на этот процесс, уже работают 215 000 сайтов]]></title>
-        <id>https://habr.com/ru/articles/1108088/</id>
-        <link href="https://habr.com/ru/articles/1108088/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108088"/>
-        <updated>2026-11-15T16:48:32.000Z</updated>
-        <summary type="html"><![CDATA[В хостинг‑провайдере Beget заявили, что мощность DDoS-атаки против компании выросла и сейчас составляет 2,1 Тбит/с (ранее была 850 Гбит/с). Команда сервиса продолжает отражать атаку, службы Beget работают стабильно, хотя атакующие последовательно перебирают подсети, пытаясь нарушить доступность сервисов.
- Читать далее]]></summary>
-        <author>
-            <name>denis-19</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Keychron представила трекбол T1 HE с регулировкой шара по трём осям]]></title>
-        <id>https://habr.com/ru/articles/1108086/</id>
-        <link href="https://habr.com/ru/articles/1108086/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108086"/>
-        <updated>2026-11-15T16:39:05.000Z</updated>
-        <summary type="html"><![CDATA[Keychron представила беспроводной трекбол T1 HE с регулируемым положением шара и настраиваемыми кнопками. Поставки ожидаются в начале декабря 2026 года, а стоимость составляет 60 долларов.
- Читать далее]]></summary>
-        <author>
-            <name>daniilshat</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Экономика идей в эпоху вайб-кодинга — почему код подешевел, а бизнес нет]]></title>
-        <id>https://habr.com/ru/articles/1108084/</id>
-        <link href="https://habr.com/ru/articles/1108084/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108084"/>
-        <updated>2026-11-15T16:31:12.000Z</updated>
-        <summary type="html"><![CDATA[Частная клиника платит больше 4 миллионов рублей в год за white-label приложение, аналог DocDoc. Обновления есть, кастомизация ограничена. Клиника решает, что это дорого, и нанимает двух разработчиков - за три месяца они вайбкодят замену. В три раза дешевле. Приложение полностью в собственности компании, кастомизируется без доплат, без ежегодной подписки.
-Эту историю рассказали в комментариях к статье “Навайбкодил более 30 Open Source приложений, и вот что я понял”, и она тут же разошлась на две стороны баррикад. Одна сторона - “работа тех двоих стоит существенно больше, чем клиника готова заплатить”. Другая - “куча исходников, которые никто не читал, кто будет чинить утечку ПДн, отвечать за DDoS, фиксить баг через три года, когда эти двое уйдут в закат”.
-Спор не решился. И это нормально - потому что он идёт не первый год, просто раньше стороны менялись местами реже.
- Читать далее]]></summary>
-        <author>
-            <name>DmNep</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[Перевод] Оптический аудиокабель рассчитан на 10 метров. Я пустил его звук на 143 км через SFP]]></title>
-        <id>https://habr.com/ru/articles/1108080/</id>
-        <link href="https://habr.com/ru/articles/1108080/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108080"/>
-        <updated>2026-11-15T16:15:22.000Z</updated>
-        <summary type="html"><![CDATA[TOSLINK, оптический аудиовыход музыкального центра и звуковой карты, по спецификации работает примерно на 10 метрах. Автор оригинала, сетевой инженер, пропустил его сигнал через обычные SFP-трансиверы и каналы CWDM и DWDM, которые ему одолжили операторы, между дата-центрами Лондона и Слау. Задержку петли он мерил осциллографом и по ней считал длину пути туда и обратно: около 2,2 км, 16,8 км и в итоге около 143 км, больше чем в 14 тысяч раз дальше штатного. По дороге одна поездка в дата-центр сорвалась: дальнобойный 10G-модуль не пропускал сигнал ниже нескольких мегагерц. Причиной оказалась микросхема восстановления тактовой частоты (CDR), а модуль, проданный как «1G без CDR», судя по маркировке и поведению на генераторе, был перепрошитым 10G.
- Читать далее]]></summary>
-        <author>
-            <name>opium</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Министр иностранных дел Эстонии заявил о закрытии всех погранпереходов с Россией с 1 декабря 2026 года]]></title>
-        <id>3256921</id>
-        <link href="https://vc.ru/migration/3256921-estoniya-zakryvaet-pogranperekhody-s-rossiey?from=rss"/>
-        <updated>2026-11-15T16:13:41.000Z</updated>
-        <summary type="html"><![CDATA[Маргус Цахкна анонсировал решение на своей странице в X.]]></summary>
-        <author>
-            <name>Полина Лааксо</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[unattended‑upgrades был включен и с июля не поставил ни одного обновления]]></title>
-        <id>https://habr.com/ru/articles/1107418/</id>
-        <link href="https://habr.com/ru/articles/1107418/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1107418"/>
-        <updated>2026-11-15T16:00:27.000Z</updated>
-        <summary type="html"><![CDATA[Уязвимости в PHP и Ubuntu в последнее время выходят чуть ли не каждый день, и на серверах их обычно закрывает unattended-upgrades. На четырех наших серверах он был установлен и включен, таймеры apt срабатывали по расписанию. При этом с июля он не поставил ни одного пакета.
- Читать далее]]></summary>
-        <author>
-            <name>DanielSpravtsev</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Кошка‑левша и правый усик пчелы. Что такое латеральность и зачем она животным]]></title>
-        <id>https://habr.com/ru/companies/ru_mts/articles/1107544/</id>
-        <link href="https://habr.com/ru/companies/ru_mts/articles/1107544/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1107544"/>
-        <updated>2026-11-15T15:38:25.000Z</updated>
-        <summary type="html"><![CDATA[С тем, что люди бывают правшами и левшами, все более-менее понятно: обычно достаточно посмотреть, какой рукой человек пишет или держит ложку. У животных подобные привычки тоже встречаются, хотя заметить их сложнее. Кот может раз за разом доставать игрушку одной лапой, а птица — поворачиваться к интересному предмету определенным глазом. 
-Причем лапами дело не ограничивается: у пчел, например, правый и левый усики по-разному участвуют в общении с сородичами. Все это называют латеральностью и изучают довольно занятными способами, — в одном из опытов, например, цыплятам пришлось одновременно искать еду среди камешков и следить за моделью хищника. Давайте посмотрим, что удалось выяснить и зачем нервной системе такое разделение работы. 
- Читать далее]]></summary>
-        <author>
-            <name>veta_pf (МТС)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ИИ за неделю — Claude Fable 5.2, Gemini и новые бенчмарки: 9–15 ноября]]></title>
-        <id>https://habr.com/ru/companies/bothub/articles/1108060/</id>
-        <link href="https://habr.com/ru/companies/bothub/articles/1108060/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108060"/>
-        <updated>2026-11-15T15:37:50.000Z</updated>
-        <summary type="html"><![CDATA[За эту неделю вышло сразу несколько интересных обновлений. Anthropic показала модель, которая координирует тысячи агентов и берётся за научные задачи. Google продолжает переносить Gemini из чатов в физический мир. Meta* выпустила компактную модель для агентных сценариев, а разработчики бенчмарков пытаются наконец-то оценивать реальную работу ИИ.
-Собрали главное за 9–15 ноября: релизы, исследования, инструменты и немного индустриальной кухни. 
- Читать далее]]></summary>
-        <author>
-            <name>DashaPasha (BotHub)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Вайбкодинг для самых маленьких. Часть 1]]></title>
-        <id>https://habr.com/ru/articles/1107966/</id>
-        <link href="https://habr.com/ru/articles/1107966/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1107966"/>
-        <updated>2026-11-15T15:30:24.000Z</updated>
-        <summary type="html"><![CDATA[Что такое вайбкодинг и действительно ли для создания собственных приложений больше не нужно уметь программировать? В этой статье разберёмся, как работают ИИ-агенты, чем они отличаются от обычных языковых моделей и какие инструменты можно использовать для разработки. А затем на практике создадим собственное приложение с помощью Codex, не написав ни одной строчки кода.  
- Читать далее]]></summary>
-        <author>
-            <name>Viacheslav-hub</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Какие слои что знают: сравниваем RWKV-7 и трансформеры послойными пробами]]></title>
-        <id>https://habr.com/ru/articles/1108076/</id>
-        <link href="https://habr.com/ru/articles/1108076/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108076"/>
-        <updated>2026-11-15T15:06:00.000Z</updated>
-        <summary type="html"><![CDATA[Где языковая модель хранит порядок слов, грамматику и смысл — и зависит ли это от архитектуры? Я обучил 12 небольших моделей, которые отличаются только архитектурой, и проверил линейными пробами каждый слой каждого чекпоинта. Короткий вывод: на этом масштабе заметнее всего различается то, как хранится позиция токена, а для синтаксиса и смысла модели при равном loss выглядят похоже.
-Сравнивал RWKV-7, трансформер с RoPE и трансформер без позиционного кодирования (NoPE). Размеров два (56.6M и 115M параметров), языков два (русский, английский), на модель 1–2 млрд токенов, по 21 чекпоинту на прогон, у 9 из 12 прогонов есть второй сид инициализации.
-Позицию токена линейная проба считывает из NoPE почти идеально, из RoPE заметно хуже, из RWKV ещё хуже (R² от log(1+t) на лучшем слое: 0.99 / 0.38–0…]]></summary>
-        <author>
-            <name>RafaelUI</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Чужая программа молчит: как отличить «долго» от «зависло» и «упало раньше, чем заметили»]]></title>
-        <id>https://habr.com/ru/articles/1108066/</id>
-        <link href="https://habr.com/ru/articles/1108066/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108066"/>
-        <updated>2026-11-15T14:43:51.000Z</updated>
-        <summary type="html"><![CDATA[Есть приложение для Mac, которое запускает Windows-игры через слой совместимости: внутри Steam для Windows, игры и всё, что они с собой тащат. Когда человек нажимает «Играть», работу делают чужие программы — клиент Steam, сама игра, её программа отчёта о сбоях. Встраиваться в них нельзя. Видно только то, что снаружи: список процессов, окна на экране и журналы, которые Steam пишет на диск.
-Из этого вырастают два вопроса, на которые нужен ответ за секунды, а не за минуты:
-ничего не происходит — это «медленно» или уже «никогда»;
-игра упала за пару секунд, а процессы опрашиваются раз в три — как вообще узнать, что она была?
-Ниже — замеры, правила, которые из них получились, и ошибки, которые нашлись по дороге.
- Читать далее]]></summary>
-        <author>
-            <name>aonetimeusername</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Мобильная разработка за неделю #653 (9 — 15 ноября)]]></title>
-        <id>https://habr.com/ru/articles/1108070/</id>
-        <link href="https://habr.com/ru/articles/1108070/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108070"/>
-        <updated>2026-11-15T14:33:40.000Z</updated>
-        <summary type="html"><![CDATA[В этом дайджесте протоколы в iOS-приложении и быстродействие разных Apple Silicon, будильник, который точно звонит, и архитектура для создания мобильных приложений с использованием агентов, пишем софт на Symbian в 2026 году, что на самом деле помогает удержать подписчиков в экране отмены подписки, роботеплицы и многое другое. Заходите!
- Читать далее]]></summary>
-        <author>
-            <name>RoboForm</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Техническая документация как артефакт коммуникации]]></title>
-        <id>https://habr.com/ru/articles/1108064/</id>
-        <link href="https://habr.com/ru/articles/1108064/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108064"/>
-        <updated>2026-11-15T14:11:47.000Z</updated>
-        <summary type="html"><![CDATA[Ещё недавно техническую документацию в командах часто приходилось буквально проталкивать через строгие требования, так как разработчикам не хватало времени или желания писать и поддерживать её.
-С появлением AI-агентов документацию стало проще создавать — её стало больше, но пользы это не прибавило: документы часто генерируют для галочки или только ради контекста агента, забывая о людях.
-Документация — прежде всего инструмент коммуникации: она передаёт знания и договорённости между людьми и отделами. И агент стал ещё одним звеном этой цепочки, которому просто тоже нужны свои рабочие материалы.
-В статье показываю, как в наших командах устроена работа с документацией в этих безумных современных условиях.
- Читать далее]]></summary>
-        <author>
-            <name>aks2dio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[43 200 запросов при обновлении Docker: blue‑green убрал 502, но осталось 11 ошибок]]></title>
-        <id>https://habr.com/ru/articles/1108062/</id>
-        <link href="https://habr.com/ru/articles/1108062/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108062"/>
-        <updated>2026-11-15T14:10:29.000Z</updated>
-        <summary type="html"><![CDATA[Проверил 3 способа обновления Docker на 43 200 запросах: blue-green убрал 502, но оставил 11 ошибок.
- Читать далее]]></summary>
-        <author>
-            <name>verin_is</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[Перевод] Модули MAX7219 бывают двух ширин: я развёл свои платы, чтобы собрать панель WOPR без щелей]]></title>
-        <id>https://habr.com/ru/articles/1108058/</id>
-        <link href="https://habr.com/ru/articles/1108058/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108058"/>
-        <updated>2026-11-15T14:05:05.000Z</updated>
-        <summary type="html"><![CDATA[Готовый проект панели WOPR из «Военных игр» для серверной стойки выглядел простым: напечатать корпус, вставить двенадцать светодиодных матриц 8×8 на MAX7219 и прошить скетч. Но напечатанные детали оказались коротковаты для трёх модулей: в корпусе остался зазор 12 мм. Модули бывают шириной 128 и 132 мм, в объявлениях часто указана не та ширина, а у узких модулей, которые нашёл автор, дисплеи впаяны без панелек, и плата не держится в пазах корпуса. Новая MAX7219 у дистрибьютора стоит почти 20 долларов, дороже трёх готовых модулей с Amazon или AliExpress. Глен Акинс развёл свою плату 32×32 мм, размножил её до 128 мм, снял микросхемы и дисплеи с дешёвых модулей и собрал бесшовный дисплей 8×96. Схемы, Gerber-файлы и правки скетча — в статье.
- Читать далее]]></summary>
-        <author>
-            <name>opium</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Serde в Rust: как отсутствующее поле JSON незаметно отключало настройки приложения]]></title>
-        <id>https://habr.com/ru/articles/1108056/</id>
-        <link href="https://habr.com/ru/articles/1108056/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108056"/>
-        <updated>2026-11-15T13:50:03.000Z</updated>
-        <summary type="html"><![CDATA[В Rust есть немало способов выстрелить себе в ногу, даже когда компилятор доволен, тесты проходят, а приложение работает без ошибок. Иногда для этого достаточно одного атрибута, который делает ровно то, что написано в документации.
-При разработке NetRuleRouter столкнулся с довольно странным поведением. Две настройки должны были быть включены по умолчанию, но после обмена данными между компонентами приложения оказывались выключенными. При этом JSON успешно обрабатывался, ошибок десериализации не возникало, а подозрительные значения выглядели совершенно допустимыми.
-Причина оказалась не в Qt, не в IPC и даже не в ошибке библиотеки. Проблема скрывалась в том, как обычное отсутствие поля превращалось в конкретное значение.
-Разобраться помог Serde — один из наиболее распространённых инструментов сериализации в экосистеме Rust. Причём позднее похожая ситуация обнаружилась уже при диагностике сетевых адаптеров, где цена неправильного значения могла быть значительно выше, чем просто сброшенная настройка.
- Читать далее]]></summary>
-        <author>
-            <name>krox</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Зафиксирована масштабная DDoS‑атака на инфраструктуру Beget]]></title>
-        <id>https://habr.com/ru/articles/1108054/</id>
-        <link href="https://habr.com/ru/articles/1108054/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108054"/>
-        <updated>2026-11-15T13:49:42.000Z</updated>
-        <summary type="html"><![CDATA[В хостинг‑провайдере Beget сообщили о масштабной DDoS-атаке на инфраструктуру. По оценке специалистов компании, целью кибератаки стала попытка нарушить планы по восстановлению после первого взлома.
- Читать далее]]></summary>
-        <author>
-            <name>denis-19</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Выпуск дистрибутива Deepin 25.3, развивающего собственное графическое окружение]]></title>
-        <id>https://www.opennet.ru/opennews/art.shtml?num=66694</id>
-        <link href="https://www.opennet.ru/opennews/art.shtml?num=66694"/>
-        <updated>2026-11-15T13:36:34.000Z</updated>
-        <summary type="html"><![CDATA[Опубликован релиз дистрибутива Deepin 25.3, развивающего собственный рабочий стол Deepin Desktop Environment (DDE), а также около 40 пользовательских приложений, среди которых музыкальный проигрыватель Deepin Music, видеоплеер Deepin Movie, инсталлятор и центр установки программ Deepin Store. Проект основан группой разработчиков из Китая, но трансформировался в международный проект и поддерживает русский язык. Репозиторий дистрибутива включает более 8000 пакетов. Все наработки распространяются под лицензией GPLv3. Размер загрузочных iso-образов 7.2 ГБ (amd64, arm64,  riscv64 и loongarch64).]]></summary>
-        <author>
-            <name>OpenNews.opennet.ru: Общая лента новостей</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Как Scrum карьере моей помог]]></title>
-        <id>https://habr.com/ru/articles/1108050/</id>
-        <link href="https://habr.com/ru/articles/1108050/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108050"/>
-        <updated>2026-11-15T13:24:48.000Z</updated>
-        <summary type="html"><![CDATA[Сегодня – обещанная история о том, как я получил повышение благодаря книге. Ситуация, скорее, забавная – о пользе совпадения интересов с начальником. Слышали, наверное, шуточные рекомендации – увлекайся тем же, чем занимаются вышестоящие, и общность увлечений может открыть новые пути развития карьеры.
-У меня получилось почти так же, но совпадение вышло случайным.
-Работал я ИТ-директором (это главный над программистами и системными администраторами). Всё было хорошо, но вдруг сменился директор предприятия – мой непосредственный руководитель. С предыдущим начальником у меня всё было хорошо – я не только айтишными делами занимался, но и участвовал в изменении работы других отделов. Был, можно сказать, уважаемым человеком.
-Новый директор сказал, что быть такого не может, и место ваше, господин ИТ-директор, в серверной, с мышами и пауками. Я не сразу сдался, пытался ему рассказать о прошлых проектах, которые мы с прошлым директором делали. Он послушал, покивал, но остался непреклонен.
-Я немного порасстраивался, но делать нечего – надо двигаться дальше. Поступил, как советовали Оскар Хартманн и Остин Клеон – просто продолжал. В то время я как раз дочитал Scrum, и решил попробовать внедрить его в своём отделе. В каком-то смысле я был даже рад, что на мне осталась только айтишная часть – появилось время на интересные эксперименты.
-Внедрение Scrum прошло хорошо, на этом долго останавливаться не буду. Работа отдела по решению задач автоматизации ускорилась примерно в 4 раза. Впоследствии я использовал этот результат для увеличения зарплаты программистов. Пару раз на совещаниях у руководства я упоминал про Scrum, когда меня спрашивали, чего нового в отделе. Но никто, разумеется, не обратил внимания на непонятное слово.
- Читать далее]]></summary>
-        <author>
-            <name>nmivan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[США против Paramount: как Голливуд лишился своих кинотеатров]]></title>
-        <id>https://habr.com/ru/articles/1107964/</id>
-        <link href="https://habr.com/ru/articles/1107964/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1107964"/>
-        <updated>2026-11-15T13:20:16.000Z</updated>
-        <summary type="html"><![CDATA[Представьте: под новый год ваши родители принесли с работы подарочный набор. В нём вас ждёт один‑единственный киндер‑сюрприз, штук десять нормальных конфет и целая россыпь «Буревестников», «Ромашек», «Цитронов» и «Ласточек».
-Этот опыт внезапно роднит вас с владельцами независимых кинотеатров в США тридцатых годов.
-В этом материале я расскажу о судебном процессе, который продлился 10 лет и определил современный облик киноиндустрии. 
- Читать далее]]></summary>
-        <author>
-            <name>Catx2</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Разоблачаем магию deb-пакетов]]></title>
-        <id>https://habr.com/ru/articles/1108038/</id>
-        <link href="https://habr.com/ru/articles/1108038/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1108038"/>
-        <updated>2026-11-15T13:14:29.000Z</updated>
-        <summary type="html"><![CDATA[Дорогой читатель!
-Сегодня мы разберёмся, как устроены .deb-пакеты в Linux, и убедимся, что никакой магии в них нет. Превратим небольшой C++ - сервер в устанавливаемый пакет, добавим конфиг и systemd-юнит, разберёмся с зависимостями и обновлениями. Затем автоматизируем сборку и опубликуем пакет в своём APT-репозитории - чтобы устанавливать его одной командой.
-Интерактивный учебник - Открыть учебник
-Материалы статьи - Код и примеры на GitHub
- А ловко ты это придумал....]]></summary>
-        <author>
-            <name>Xoore4ik</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Хостинг-провайдер Beget сообщил о масштабной DDoS-атаке на свою инфраструктуру]]></title>
-        <id>3256706</id>
-        <link href="https://vc.ru/services/3256706-ddos-ataka-na-hosting-beget?from=rss"/>
-        <updated>2026-11-15T13:13:40.000Z</updated>
-        <summary type="html"><![CDATA[Не успев полностью восстановиться после кибератаки, с которой столкнулся в начале ноября 2026 года.]]></summary>
-        <author>
-            <name>Полина Лааксо</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Уран и сковородки: история тефлона]]></title>
-        <id>https://habr.com/ru/companies/ruvds/articles/1105466/</id>
-        <link href="https://habr.com/ru/companies/ruvds/articles/1105466/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1105466"/>
-        <updated>2026-11-15T13:01:14.000Z</updated>
-        <summary type="html"><![CDATA[В моём детстве у родителей на кухне была тяжеленная чёрная сковородка (скорее всего, чугунная). У неё была съёмная ручка, и на ней отлично получалось жарить семечки. А вот яичница к ней прилипала похлеще пальцев к суперклею. Но долгое время все жили в парадигме «по-другому не бывает».
-Оказалось, ещё как бывает! Примерно в 1995 году у нас появилась первая тефлоновая сковорода, и процесс готовки просто преобразился. И не только у нас. Тефлон был настоящим культурным феноменом: о нём сочиняли анекдоты, о нём ходили легенды, а людей, с которых всё как с гуся вода, на какое-то время стали называть тефлоновыми. Мол, ничего к ним не прилипает.
-Со временем страсти поутихли, тефлон вошёл в нашу жизнь и занял там важное место, а на кухню даже частично вернулись чугунные сковородки. Если говорить совсем честно, то прижарить яичницу можно и к тефлоновой сковороде, просто это сложнее.
- Читать далее]]></summary>
-        <author>
-            <name>TichyProtocol (RUVDS.com)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[«Падение биткоина испытывает на прочность даже самых преданных сторонников крипторынка»]]></title>
-        <id>3256503</id>
-        <link href="https://vc.ru/crypto/3256503-padenie-bitkoina-i-ego-vliyanie-na-kriptorynok?from=rss"/>
-        <updated>2026-11-15T11:35:21.000Z</updated>
-        <summary type="html"><![CDATA[Криптоиндекс страха и жадности, который отражает настроения рынка, находится в зоне «экстремального страха».]]></summary>
-        <author>
-            <name>Полина Лааксо</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Представлен XRAID с реализацией RAID для XFS]]></title>
-        <id>https://www.opennet.ru/opennews/art.shtml?num=66692</id>
-        <link href="https://www.opennet.ru/opennews/art.shtml?num=66692"/>
-        <updated>2026-11-15T07:24:44.000Z</updated>
-        <summary type="html"><![CDATA[Кристоф Хелвиг (Christoph Hellwig), мэйнтейнер подсистем DMA, KVM, Slab Allocator и архитектуры PowerPC в ядре Linux, представил первый публичный выпуск XRAID, реализации  декластеризованного RAID с контролем чётности, интегрированной в файловую систему XFS. Проект создан с целью добавления возможности использования RAID на зонированных устройствах хранения, таких как диски  SMR (Shingled Magnetic Recording), и предоставления высокопроизводительной реализации RAID для поддержания целостности данных. Помимо зонированных устройств, XRAID также поддерживает работу на обычных жёстких дисках и SSD-накопителях, демонстрируя на последних существенный прирост производительности по сравнению с mdraid (до 20 раз при записи).]]></summary>
-        <author>
-            <name>OpenNews.opennet.ru: Общая лента новостей</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[«Беспрецедентно»: SpaceX впервые поймала корабль Starship с помощью «рук»-манипуляторов на стартовой площадке]]></title>
-        <id>3256278</id>
-        <link href="https://vc.ru/future/3256278-spacex-vpervye-pojala-starship-s-pomoshyu-manipulyatorov-na-starte?from=rss"/>
-        <updated>2026-11-15T07:20:33.000Z</updated>
-        <summary type="html"><![CDATA[Он вернулся на место запуска после 22-часового полёта и 14 витков вокруг Земли.]]></summary>
-        <author>
-            <name>Полина Лааксо</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Выпуск открытого API-клиента Kurlo 3.1]]></title>
-        <id>https://www.opennet.ru/opennews/art.shtml?num=66690</id>
-        <link href="https://www.opennet.ru/opennews/art.shtml?num=66690"/>
-        <updated>2026-11-15T05:07:10.000Z</updated>
-        <summary type="html"><![CDATA[Опубликован выпуск Kurlo 3.1, графического интерфейса для отладки и тестирования API, развиваемого как альтернатива системам Postman, Insomnia, Bruno и Yaak. Код написан на Go и Svelte с использованием фреймворка Wails, который вместо встроенного движка Chromium использует системный WebView, и распространяется под лицензией MIT. Готовые сборки формируются для Linux (AppImage), Windows и macOS.]]></summary>
-        <author>
-            <name>OpenNews.opennet.ru: Общая лента новостей</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Выпуск Wine 11.22]]></title>
-        <id>https://habr.com/ru/articles/1107800/</id>
-        <link href="https://habr.com/ru/articles/1107800/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1107800"/>
-        <updated>2026-11-15T04:37:11.000Z</updated>
-        <summary type="html"><![CDATA[В первой половине ноября 2026 года вышла новая экспериментальная версия открытой реализации программного интерфейса Windows Win32 API для ОС на базе Linux, macOS и BSD Wine 11.22. Выпуск Wine 10.0 состоялся в январе 2025 года. Релиз Wine 11.0 случился 13 января 2026 года. Версия Wine 12.0 ожидается в начале следующего года.
- Читать далее]]></summary>
-        <author>
-            <name>denis-19</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[Перевод] Терминал с обложки Kraftwerk: ремонт без схемы и замена ПЗУ, которые давно не выпускают]]></title>
-        <id>https://habr.com/ru/articles/1107956/</id>
-        <link href="https://habr.com/ru/articles/1107956/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1107956"/>
-        <updated>2026-11-15T04:25:29.000Z</updated>
-        <summary type="html"><![CDATA[Hazeltine 1420/1500 (снаружи эти модели не отличить) стоит на обложке альбома Kraftwerk «Computerwelt» 1981 года. Экземпляр, который восстанавливал Бернардо Кастрап, автор ретрокомпьютера Agon Light, судя по всему, когда-то пустили на запчасти: строчный транзистор пробит, одна EPROM с прошивкой не читается, а на плате пустует место под силовой транзистор TO-3. Схем 1420 автор в сети не нашёл, поэтому плату пришлось частично реверсить. При первом включении изображения не было, а резистор 27 Ом перед стабилизатором +15 В сгорел за секунды. Оказалось, что пропавший транзистор был проходным: он брал на себя около 0,8 А шины, оставляя 7815 лишь задавать напряжение. Автор заменил узел импульсным преобразователем, а фирменные ПЗУ знакогенератора, замену которым найти почти невозможно, считал и заменил самодельными адаптерами на EEPROM и логике 74HCT.
- Читать далее]]></summary>
-        <author>
-            <name>opium</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Самолеты Copa Airlines и UPS столкнулись в Майами]]></title>
-        <id>https://ru.investing.com/news/economy-news/article-3471369</id>
-        <link href="https://ru.investing.com/news/economy-news/article-3471369"/>
-        <updated>2026-11-15T04:23:54.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Greenland Acquisition: доходы, прибыль побили прогнозы в Q3]]></title>
-        <id>https://ru.investing.com/news/earnings/article-3471368</id>
-        <link href="https://ru.investing.com/news/earnings/article-3471368"/>
-        <updated>2026-11-15T04:17:21.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Директор ACNB Фрэнк Элснер III купил акции на $250]]></title>
-        <id>https://ru.investing.com/news/insider-trading-news/article-93CH-3471367</id>
-        <link href="https://ru.investing.com/news/insider-trading-news/article-93CH-3471367"/>
-        <updated>2026-11-15T03:47:15.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ING назвала 10 ключевых вопросов для экономики Китая к 2027 году]]></title>
-        <id>https://ru.investing.com/news/stock-market-news/article-3471365</id>
-        <link href="https://ru.investing.com/news/stock-market-news/article-3471365"/>
-        <updated>2026-11-15T03:40:50.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Saba Capital продала акции PIMCO Dynamic Income на $406 836]]></title>
-        <id>https://ru.investing.com/news/insider-trading-news/article-93CH-3471364</id>
-        <link href="https://ru.investing.com/news/insider-trading-news/article-93CH-3471364"/>
-        <updated>2026-11-15T03:31:56.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Глава Neonc Technologies купил акций компании на $294,5 тыс.]]></title>
-        <id>https://ru.investing.com/news/insider-trading-news/article-93CH-3471363</id>
-        <link href="https://ru.investing.com/news/insider-trading-news/article-93CH-3471363"/>
-        <updated>2026-11-15T03:17:25.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[KDT Ibotta Holdings продала акции Ibotta на $11,7 млн]]></title>
-        <id>https://ru.investing.com/news/insider-trading-news/article-93CH-3471361</id>
-        <link href="https://ru.investing.com/news/insider-trading-news/article-93CH-3471361"/>
-        <updated>2026-11-15T03:02:33.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Аудит MIT-p50c для Qwen3.5-0.8B и редактирование весов с сохранением норм (SGNE-CC) при лимите 32 768 токенов]]></title>
-        <id>https://habr.com/ru/articles/1107950/</id>
-        <link href="https://habr.com/ru/articles/1107950/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1107950"/>
-        <updated>2026-11-15T02:51:53.000Z</updated>
-        <summary type="html"><![CDATA[Qwen3.5-0.8B — модель с 752 млн параметров, 18 рекуррентными слоями GatedDeltaNet и 6 слоями внимания. В проверенных прогонах с весами BF16 она часто не завершает размышление до лимита в 32 768 новых токенов. В работе MIT CSAIL Sparks of Weight-Space Programming (Takehi et al., 2026) правка весов без дообучения MIT-p50c повышает точность на MATH-500 с 7.9% до 48.1% — в среднем по четырём прогонам vLLM с настройками из карточки модели.
-Сохраняется ли сокращение зацикливания без случайного выбора токенов и штрафа за повторы? Какие различия в геометрии весов сопровождают изменение поведения?
-В статье сопоставлены геометрия и поведение MIT-p50c и SGNE-CC (3.13 МиБ) на MATH-500, MGSM-240, BBH-160, HumanEval-164 и MultiSpeech-64 при лимите 32 768 токенов.
- Читать далее]]></summary>
-        <author>
-            <name>igorzhuk</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Директор San Juan Basin Royalty Trust купил акций на $1,4 млн]]></title>
-        <id>https://ru.investing.com/news/insider-trading-news/article-93CH-3471360</id>
-        <link href="https://ru.investing.com/news/insider-trading-news/article-93CH-3471360"/>
-        <updated>2026-11-15T02:47:23.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Великобритания расширит программу гарантий трудоустройства молодежи]]></title>
-        <id>https://ru.investing.com/news/economy-news/article-3471358</id>
-        <link href="https://ru.investing.com/news/economy-news/article-3471358"/>
-        <updated>2026-11-15T02:16:30.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Глава Orion Energy Systems Салли Уошлоу купила акций на $9 906]]></title>
-        <id>https://ru.investing.com/news/insider-trading-news/article-93CH-3471356</id>
-        <link href="https://ru.investing.com/news/insider-trading-news/article-93CH-3471356"/>
-        <updated>2026-11-15T01:32:42.000Z</updated>
-        <author>
-            <name>Investing.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Сборка AOSP на MacBook, или Приключения Android-разработчика]]></title>
-        <id>https://habr.com/ru/articles/1107948/</id>
-        <link href="https://habr.com/ru/articles/1107948/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1107948"/>
-        <updated>2026-11-15T00:42:41.000Z</updated>
-        <summary type="html"><![CDATA[Привет, Хабр!
-Я занимаюсь программированием под Android с 2015 года. За это время много где поработал и много чего повидал: галеры, крупный ритейл, потом долгий путь в банках и финтехе. Задачи были совершенно разнообразные: от бизнес-фич и кастомных view до SDK, безопасности и 3D-сцен на OpenGL. Я ловил баги, которые жили только на прошивках конкретных вендоров, и читал стектрейсы, уходящие куда-то вглубь com.android.internal. Но за всё это время я ни разу не собирал исходники AOSP и не пытался кастомизировать сборку (хотя пару раз приходилось смотреть некоторые части исходников ОС). И тут я решил закрыть этот пробел, отправившись, как говорится в классической шутке, в увлекательное путешествие на “15 минут”… И вот что из этого вышло.
- Читать далее]]></summary>
-        <author>
-            <name>red-byte</name>
         </author>
     </entry>
 </feed>
